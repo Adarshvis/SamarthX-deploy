@@ -1,0 +1,463 @@
+[
+  {
+    "_id": "68d5a070cf23b1c2e809c5ad",
+    "createdAt": "2025-09-25T20:05:04.905Z",
+    "updatedAt": "2025-10-04T04:38:52.484Z",
+    "title": "Home",
+    "slug": "home",
+    "status": "published",
+    "menuOrder": 1,
+    "linkType": "internal",
+    "layout": [
+      {
+        "blockType": "heroBlock",
+        "heroImage": "68d5a06dcf23b1c2e809c59c",
+        "headline": "Transformative Governance in School Education",
+        "subHeadline": "A Unified-Platform Solution for Schools, Government, Students, and Parents.",
+        "primaryButton": {
+          "label": "Login",
+          "url": "#",
+          "icon": "angle-down"
+        },
+        "secondaryButton": {
+          "label": "Learn More",
+          "url": "#",
+          "icon": "arrow-right"
+        },
+        "id": "68d5a05090c8df32e0bf1ddf"
+      },
+      {
+        "blockType": "schoolAnalysisBlock",
+        "title": "School Analysis",
+        "backgroundImage": "68d6aba533bef04c6a19cb90",
+        "stateTableData": {
+          "title": "State",
+          "subtitle": "No.of School",
+          "states": [
+            {
+              "rank": 1,
+              "stateName": "Uttar Pradesh",
+              "schoolCount": "258.1K",
+              "id": "68d6cb8dd953cf9230716b09"
+            },
+            {
+              "rank": 2,
+              "stateName": "Madhya Pradesh",
+              "schoolCount": "125.6K",
+              "id": "68d6d109d953cf9230716b0b"
+            },
+            {
+              "rank": 3,
+              "stateName": "Maharashtra",
+              "schoolCount": "112.5K",
+              "id": "68d6d125d953cf9230716b0d"
+            },
+            {
+              "rank": 4,
+              "stateName": "Bihar",
+              "schoolCount": "104.9K",
+              "id": "68d6d13fd953cf9230716b0f"
+            },
+            {
+              "rank": 5,
+              "stateName": "West Bengal",
+              "schoolCount": "99.7K",
+              "id": "68d6d149d953cf9230716b11"
+            },
+            {
+              "rank": 6,
+              "stateName": "Tamil Nadu",
+              "schoolCount": "87.2K",
+              "id": "68d6d155d953cf9230716b13"
+            },
+            {
+              "rank": 7,
+              "stateName": "Rajasthan",
+              "schoolCount": "83.4K",
+              "id": "68d6d15ed953cf9230716b15"
+            },
+            {
+              "rank": 8,
+              "stateName": "Karnataka",
+              "schoolCount": "76.5K",
+              "id": "68d6d1bfd953cf9230716b17"
+            },
+            {
+              "rank": 9,
+              "stateName": "Gujarat",
+              "schoolCount": "72.3K",
+              "id": "68d6d1cdd953cf9230716b19"
+            },
+            {
+              "rank": 10,
+              "stateName": "Odisha",
+              "schoolCount": "65.8K",
+              "id": "68d6d1dfd953cf9230716b1b"
+            },
+            {
+              "rank": 11,
+              "stateName": "Kerala",
+              "schoolCount": "58.4K",
+              "id": "68d6d352d953cf9230716b1d"
+            },
+            {
+              "rank": 12,
+              "stateName": "Telangana",
+              "schoolCount": "53.1K",
+              "id": "68d6d372d953cf9230716b1f"
+            },
+            {
+              "rank": 13,
+              "stateName": "Andhra Pradesh",
+              "schoolCount": "49.0K",
+              "id": "68d6d37ed953cf9230716b21"
+            },
+            {
+              "rank": 14,
+              "stateName": "Haryana",
+              "schoolCount": "45.6K",
+              "id": "68d6d3b3d953cf9230716b23"
+            },
+            {
+              "rank": 15,
+              "stateName": "Punjab",
+              "schoolCount": "43.8K",
+              "id": "68d6d3c3d953cf9230716b25"
+            },
+            {
+              "rank": 16,
+              "stateName": "Uttarakhand",
+              "schoolCount": "39.2K",
+              "id": "68d6d43fd953cf9230716b27"
+            },
+            {
+              "rank": 17,
+              "stateName": "Himachal Pradesh",
+              "schoolCount": "37.5K",
+              "id": "68d6d853d953cf9230716b29"
+            },
+            {
+              "rank": 18,
+              "stateName": "Chhattisgarh",
+              "schoolCount": "35.4K",
+              "id": "68d6d8cdd953cf9230716b2b"
+            },
+            {
+              "rank": 19,
+              "stateName": "Jammu and Kashmir",
+              "schoolCount": "32.1K",
+              "id": "68d6d8d8d953cf9230716b2d"
+            },
+            {
+              "rank": 20,
+              "stateName": "Assam",
+              "schoolCount": "30.8K",
+              "id": "68d6d8e5d953cf9230716b2f"
+            }
+          ]
+        },
+        "mapComponent": {
+          "mapImage": "68d6ad6433bef04c6a19cba9",
+          "mapTitle": ""
+        },
+        "statisticsCards": {
+          "nationalDataTitle": "All India/National (2023-24)",
+          "schoolsData": {
+            "total": "1471891",
+            "urban": "2.60 Lakh",
+            "rural": "12.12 Lakh"
+          },
+          "teachersData": {
+            "total": "1471891",
+            "male": "45.77 Lakh",
+            "female": "58.31 Lakh"
+          },
+          "studentsData": {
+            "total": "1471891",
+            "boys": "12.60 Crore",
+            "girls": "11.12 Crore"
+          },
+          "impactMetricsTitle": "Impact of Various Schemes and Initiatives",
+          "impactMetrics": [
+            {
+              "title": "Gross Enrollment Ratio",
+              "primaryLabel": "Middle",
+              "primaryValue": "89.5%",
+              "secondaryLabel": "Secondary",
+              "secondaryValue": "66.5",
+              "id": "68d6eea5bbae145aa065fc3c"
+            },
+            {
+              "title": "Pupil-Teacher Rate",
+              "primaryLabel": "Preparatory",
+              "primaryValue": "13.0",
+              "secondaryLabel": "Middle",
+              "secondaryValue": "18.0",
+              "id": "68d6eeb9bbae145aa065fc3e"
+            },
+            {
+              "title": "Dropout Rate",
+              "primaryLabel": "Preparatory",
+              "primaryValue": "3.7%",
+              "secondaryLabel": "Secondary",
+              "secondaryValue": "10.5%",
+              "id": "68d6eec7bbae145aa065fc40"
+            },
+            {
+              "title": "Transition Rate",
+              "primaryLabel": "Preparatory to Middle",
+              "primaryValue": "3.7%",
+              "secondaryLabel": "Middle to secondary",
+              "secondaryValue": "10.5%",
+              "id": "68d6eedabbae145aa065fc42"
+            },
+            {
+              "title": "Schools with Drinking Water",
+              "primaryValue": "91.77%",
+              "id": "68d6f0e7bbae145aa065fc44"
+            },
+            {
+              "title": "Schools with Drinking Water",
+              "primaryValue": "98.33%",
+              "id": "68d6f103bbae145aa065fc46"
+            }
+          ]
+        },
+        "id": "68d6ab7a590442c999a62b95"
+      },
+      {
+        "blockType": "keyStatsBlock",
+        "stats": [
+          {
+            "icon": "68d6df368b2f58d4d0452c74",
+            "value": "1.2 Cr",
+            "label": "Students",
+            "id": "68d6df26d953cf9230716b3d"
+          },
+          {
+            "icon": "68d6df518b2f58d4d0452c9c",
+            "value": "320",
+            "label": "Event Success",
+            "id": "68d6df44d953cf9230716b3f"
+          },
+          {
+            "icon": "68d6df648b2f58d4d0452cbf",
+            "value": "105",
+            "label": "Professional Teacher",
+            "id": "68d6df58d953cf9230716b41"
+          },
+          {
+            "icon": "68d6df9b8b2f58d4d0452ced",
+            "value": "720",
+            "label": "Career Success",
+            "id": "68d6df72d953cf9230716b43"
+          }
+        ],
+        "id": "68d6df23d953cf9230716b3b"
+      },
+      {
+        "blockType": "learnMoreAboutUsBlock",
+        "sectionTitle": "Learn More About Us",
+        "tabs": [
+          {
+            "tabTitle": "AI-Driven",
+            "image": "68df64fb19e96e4d3aafeef3",
+            "headline": "Empowering Schools, Transforming Education - AI Driven, Governance-Connected, Future-Ready!",
+            "content": {
+              "root": {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "detail": 0,
+                        "format": 0,
+                        "mode": "normal",
+                        "style": "",
+                        "text": "Transforming education has reached unprecedented levels of accessibility and effectiveness with our groundbreaking platform, which seamlessly connects advanced intelligence with tangible real-world outcomes. Tailored specifically for educational institutions, this innovative solution empowers educators and learners alike to immerse themselves in more meaningful and impactful learning experiences. By placing a strong emphasis on collaboration, creativity, and efficiency, our platform equips users with essential resources and tools designed to elevate educational achievements. Furthermore, it fosters an environment where students can thrive, encouraging them to explore their passions and develop critical thinking skills.",
+                        "type": "text",
+                        "version": 1
+                      }
+                    ],
+                    "direction": null,
+                    "format": "",
+                    "indent": 0,
+                    "type": "paragraph",
+                    "version": 1,
+                    "textFormat": 0,
+                    "textStyle": ""
+                  }
+                ],
+                "direction": null,
+                "format": "",
+                "indent": 0,
+                "type": "root",
+                "version": 1
+              }
+            },
+            "id": "68df63ceca6ab3a98412f65c"
+          },
+          {
+            "tabTitle": "Employee",
+            "headline": "",
+            "id": "68df6829ca6ab3a98412f65e"
+          },
+          {
+            "tabTitle": "Attendance",
+            "headline": "Empowering Schools, Transforming Education - AI Driven, Governance-Connected, Future-Ready!",
+            "id": "68df6a2cca6ab3a98412f660"
+          },
+          {
+            "tabTitle": "Student Performance",
+            "headline": "Empowering Schools, Transforming Education - AI Driven, Governance-Connected, Future-Ready!",
+            "id": "68df6a3fca6ab3a98412f662"
+          },
+          {
+            "tabTitle": "Welfare &  Incentive",
+            "headline": "Empowering Schools, Transforming Education - AI Driven, Governance-Connected, Future-Ready!",
+            "id": "68df6a57ca6ab3a98412f664"
+          },
+          {
+            "tabTitle": "Infrastructure",
+            "headline": "Empowering Schools, Transforming Education - AI Driven, Governance-Connected, Future-Ready!",
+            "id": "68df6ae7ca6ab3a98412f666"
+          }
+        ],
+        "id": "68df63c8ca6ab3a98412f65a"
+      },
+      {
+        "blockType": "eventsListingBlock",
+        "sectionTitle": "Events",
+        "featuredEvent": "68e01024207e5943ee62b878",
+        "upcomingEvents": [
+          {
+            "event": "68e01485207e5943ee62b917",
+            "id": "68e0168b3084533657e6de48"
+          },
+          {
+            "event": "68e01485207e5943ee62b917",
+            "id": "68e016923084533657e6de4a"
+          },
+          {
+            "event": "68e01485207e5943ee62b917",
+            "id": "68e016983084533657e6de4c"
+          },
+          {
+            "event": "68e01485207e5943ee62b917",
+            "id": "68e0169e3084533657e6de4e"
+          }
+        ],
+        "id": "68e014a93084533657e6de3a"
+      },
+      {
+        "blockType": "contactFormBlock",
+        "sectionTitle": "Get In Touch",
+        "introText": "Our experts will reach out to Schedule a guided demo of our Student information Cloud!",
+        "contactInfo": {
+          "govLogo": "68e0a4ac0601f7374332569a",
+          "councilLogo": "68e0a4c30601f737433256b4",
+          "organizationName": "GOVERNMENT OF GOA",
+          "councilName": "Goa State Higher Education Council",
+          "address": "Goa Education Complex, Alto, Porvorim – Goa",
+          "phone": "Tel: 2410824/2415585",
+          "email": "research-dhe.goa@gov.in"
+        },
+        "formFields": {
+          "firstName": {
+            "label": "First Name*",
+            "placeholder": "Placeholder",
+            "required": true
+          },
+          "lastName": {
+            "label": "Last Name*",
+            "placeholder": "Placeholder",
+            "required": true
+          },
+          "email": {
+            "label": "Email*",
+            "placeholder": "http://example.com",
+            "required": true
+          },
+          "phone": {
+            "label": "Phone Number*",
+            "placeholder": "Placeholder",
+            "required": true,
+            "countryCode": "+91"
+          },
+          "jobTitle": {
+            "label": "Job Title*",
+            "placeholder": "Placeholder",
+            "required": true
+          },
+          "schoolDistrict": {
+            "label": "School/District*",
+            "placeholder": "Placeholder",
+            "required": true
+          },
+          "message": {
+            "label": "How can we help?",
+            "placeholder": "Placeholder",
+            "required": true
+          },
+          "submitButton": {
+            "text": "Submit"
+          }
+        },
+        "id": "68e0a3d3d97a7d75adb021e6"
+      }
+    ],
+    "seo": {},
+    "__v": 0
+  },
+  {
+    "_id": "68e0b37eb29be5a8510dbb94",
+    "createdAt": "2025-10-04T05:41:18.496Z",
+    "updatedAt": "2025-10-04T05:44:05.446Z",
+    "title": "About Us",
+    "slug": "About Us",
+    "status": "published",
+    "menuOrder": 2,
+    "linkType": "internal",
+    "layout": [],
+    "seo": {},
+    "__v": 0
+  },
+  {
+    "_id": "68e0b3a4b29be5a8510dbbae",
+    "createdAt": "2025-10-04T05:41:56.658Z",
+    "updatedAt": "2025-10-04T05:44:17.924Z",
+    "title": "Dashboard",
+    "slug": "Dashboard",
+    "status": "published",
+    "menuOrder": 3,
+    "linkType": "internal",
+    "layout": [],
+    "seo": {},
+    "__v": 0
+  },
+  {
+    "_id": "68e0b3b9b29be5a8510dbbc9",
+    "createdAt": "2025-10-04T05:42:17.036Z",
+    "updatedAt": "2025-10-04T05:44:32.158Z",
+    "title": "Parent & Student",
+    "slug": "Parent & Student",
+    "status": "published",
+    "menuOrder": 4,
+    "linkType": "internal",
+    "layout": [],
+    "seo": {},
+    "__v": 0
+  },
+  {
+    "_id": "68e0b418b29be5a8510dbc1a",
+    "createdAt": "2025-10-04T05:43:52.672Z",
+    "updatedAt": "2025-10-04T05:43:52.672Z",
+    "title": "Faqs",
+    "slug": "Faqs",
+    "status": "published",
+    "menuOrder": 5,
+    "linkType": "internal",
+    "layout": [],
+    "seo": {},
+    "__v": 0
+  }
+]

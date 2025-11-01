@@ -1,0 +1,420 @@
+.header {
+       width: 100%;
+       position: relative;
+       border-bottom: 1px solid #BEC4CC;
+       background: white;
+       padding: 0px 0;
+}
+
+.headerContainer {
+       display: flex;
+       align-items: center;
+       justify-content: space-between;
+       max-width: 1200px;
+       margin: 0 auto;
+       padding: 0 20px;
+}
+
+.mainLogo {
+       flex: 0 0 auto;
+}
+
+.mainLogoImage {
+       width: 230px;
+       height: 75px;
+       object-fit: contain;
+}
+
+.logoPlaceholder {
+       width: 230px;
+       height: 75px;
+       display: flex;
+       align-items: center;
+       justify-content: center;
+       background: #f5f5f5;
+       border: 2px dashed #ccc;
+       border-radius: 8px;
+       color: #666;
+       font-size: 14px;
+       font-weight: 500;
+}
+
+.governmentSection {
+       display: flex;
+       align-items: center;
+       gap: 20px;
+       flex: 1;
+       justify-content: center;
+}
+
+.leftLogo {
+       flex-shrink: 0;
+}
+
+.centerLogo {
+       flex-shrink: 0;
+       display: flex;
+       align-items: center;
+       justify-content: center;
+}
+
+.rightLogo {
+       flex-shrink: 0;
+       padding-bottom: 1px;
+}
+
+.governmentSection .logoPlaceholder {
+       width: 53px;
+       height: 54px;
+       font-size: 10px;
+}
+
+.governmentSection .rightLogo .logoPlaceholder {
+       width: 42px;
+       height: 78px;
+       font-size: 10px;
+}
+
+.governmentText {
+       display: flex;
+       flex-direction: column;
+       align-items: center;
+       gap: 4px;
+}
+
+.governmentName {
+       text-align: center;
+       color: black;
+       font-size: 20px;
+       font-family: 'Inter', sans-serif;
+       font-weight: 700;
+       line-height: 1;
+}
+
+.councilName {
+       text-align: center;
+       color: black;
+       font-size: 20px;
+       font-family: 'Inter', sans-serif;
+       font-weight: 500;
+       line-height: 1;
+}
+
+
+.searchContainer {
+       flex: 0 0 auto;
+}
+
+.searchBar {
+       width: 283px;
+       height: 40px;
+       position: relative;
+       border: 1.29px solid #5A6370;
+       border-radius: 19.68px;
+       background: white;
+       /* Updated search bar styling */
+}
+
+
+
+.searchInput {
+       position: absolute;
+       left: 0;
+       top: 0;
+       width: 100%;
+       height: 100%;
+       border: none;
+       border-radius: 19.68px;
+       padding: 0 0 0 40px;
+       font-size: 17.22px;
+       font-family: 'Hanken Grotesk', sans-serif;
+       font-weight: 400;
+       color: #A3ACB8;
+       background: transparent;
+       outline: none;
+}
+
+.searchInput::placeholder {
+       color: #A3ACB8;
+}
+
+.searchIcon {
+       position: absolute;
+       left: 14.40px;
+       top: 11px;
+       color: #5A6370;
+       font-size: 18px;
+       font-weight: 900;
+       z-index: 1;
+}
+
+/* Hamburger Menu */
+.hamburger {
+       display: none;
+       background: white;
+       border: none;
+       cursor: pointer;
+       padding: 8px;
+       border-radius: 4px;
+       position: absolute;
+       left: 20px;
+       top: 50%;
+       transform: translateY(-50%);
+       z-index: 1001;
+}
+
+.hamburgerIcon {
+       display: flex;
+       flex-direction: column;
+       width: 24px;
+       height: 18px;
+       justify-content: space-between;
+}
+
+.hamburgerIcon span {
+       display: block;
+       height: 3px;
+       width: 100%;
+       background-color: #1A73E9;
+       border-radius: 2px;
+       transition: all 0.3s ease;
+}
+
+.hamburger:hover .hamburgerIcon span {
+       background-color: #0D43A7;
+}
+
+/* Desktop Navigation */
+.desktopNav {
+       display: block;
+       width: 100%;
+       background: white;
+       border-bottom: 1px solid #BEC4CC;
+}
+
+.navContainer {
+       display: flex;
+       justify-content: center;
+       align-items: center;
+       gap: 37px;
+       max-width: 1600px;
+       margin: 0 auto;
+       padding: 0 20px;
+       height: 58px;
+}
+
+/* Mobile Navigation */
+.mobileNav {
+       display: none;
+       position: fixed;
+       top: 0;
+       left: 0;
+       width: 100%;
+       height: 100vh;
+       background: rgba(0, 0, 0, 0.5);
+       z-index: 1000;
+       opacity: 0;
+       visibility: hidden;
+       transition: all 0.3s ease;
+}
+
+.mobileNavOpen {
+       opacity: 1;
+       visibility: visible;
+}
+
+.mobileNavContent {
+       position: absolute;
+       top: 0;
+       left: 0;
+       width: 280px;
+       height: 100vh;
+       background: white;
+       padding: 80px 20px 20px;
+       transform: translateX(-100%);
+       transition: transform 0.3s ease;
+}
+
+.mobileNavOpen .mobileNavContent {
+       transform: translateX(0);
+}
+
+.mobileNavLink {
+       display: block;
+       padding: 16px 0;
+       text-decoration: none;
+       color: #363B42;
+       font-size: 18px;
+       font-family: 'Noto Sans', sans-serif;
+       font-weight: 500;
+       border-bottom: 1px solid #E5E7EB;
+       transition: color 0.3s ease;
+}
+
+.mobileNavLink:hover {
+       color: #1A73E9;
+}
+
+.mobileNavLinkActive {
+       color: #1A73E9 !important;
+       font-weight: 600;
+}
+
+/* Search Bar */
+.searchBar {
+       width: 283px;
+       height: 40px;
+       position: relative;
+       border: 1.29px solid #5A6370;
+       border-radius: 12.68px;
+       background: white;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+       .headerContainer {
+              max-width: 100%;
+              padding: 0 20px;
+       }
+
+       .governmentSection {
+              gap: 15px;
+       }
+
+       .governmentName,
+       .councilName {
+              font-size: 18px;
+       }
+
+       .searchBar {
+              width: 250px;
+       }
+}
+
+@media (max-width: 1024px) {
+       .hamburger {
+              display: block;
+       }
+
+       .headerContainer {
+              justify-content: space-between;
+              padding-left: 60px;
+              padding-right: 20px;
+       }
+
+       .governmentSection {
+              display: flex;
+              gap: 15px;
+       }
+
+       .governmentName,
+       .councilName {
+              font-size: 18px;
+       }
+
+       .searchBar {
+              display: block;
+              width: 220px;
+       }
+
+       .desktopNav {
+              display: none;
+       }
+
+       .mobileNav {
+              display: block;
+       }
+
+       .mainLogoImage {
+              width: 180px;
+              height: 60px;
+       }
+
+       .logoPlaceholder {
+              width: 180px;
+              height: 60px;
+              font-size: 12px;
+       }
+}
+
+@media (max-width: 920px) {
+       .headerContainer {
+              flex-direction: column;
+              align-items: center;
+              gap: 10px;
+              padding: 14px;
+              padding-left: 20px;
+              position: relative;
+       }
+
+       .hamburger {
+              position: absolute;
+              left: 20px;
+              top: 20px;
+              transform: none;
+       }
+
+       .governmentSection {
+              display: flex;
+              gap: 15px;
+              order: 2;
+       }
+
+       .searchBar {
+              display: block;
+              width: 250px;
+              order: 3;
+       }
+
+       .mainLogo {
+              order: 1;
+              margin-top: -12.5px;
+       }
+
+       .mainLogoImage {
+              width: 200px;
+              height: 70px;
+       }
+
+       .logoPlaceholder {
+              width: 200px;
+              height: 70px;
+              font-size: 12px;
+       }
+
+       .governmentName,
+       .councilName {
+              font-size: 16px;
+       }
+}
+
+@media (max-width: 480px) {
+       .headerContainer {
+              padding-left: 50px;
+              padding-right: 15px;
+       }
+
+       .mainLogo {
+              margin-top: -12.5px;
+       }
+
+       .mainLogoImage {
+              width: 150px;
+              height: 70px;
+       }
+
+       .logoPlaceholder {
+              width: 150px;
+              height: 70px;
+              font-size: 11px;
+       }
+
+       .mobileNavContent {
+              width: 260px;
+       }
+
+       .mobileNavLink {
+              font-size: 16px;
+              padding: 14px 0;
+       }
+}

@@ -1,0 +1,729 @@
+/* School Analysis Section - Figma Design Implementation */
+
+/* Import Noto Sans font */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&display=swap');
+
+/* Base Wrapper */
+.schoolAnalysisWrapper {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Noto Sans', sans-serif;
+  background: #FFFFFF;
+  border-bottom: 3px solid #1A73E9;
+}
+
+/* Section Title */
+.schoolAnalysisTitle {
+  text-align: center;
+  color: #363B42;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.2;
+  padding: 40px 0 20px 0;
+  background: #FFFFFF;
+  margin: 0;
+}
+
+/* Main Section Container */
+.schoolAnalysisSection {
+  width: 100%;
+  height: 100vh;
+  background: #F8F9FA;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 15px 0 10px 0;
+  /* Reduced from 60px 0 - using your suggestion */
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+/* Container with proper spacing */
+.schoolAnalysisContainer {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 60px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Main Content Layout */
+.schoolAnalysisContent {
+  width: 100%;
+  height: calc(100vh - 75px);
+  /* Adjusted for header height */
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  /* Make all components same height */
+  gap: 40px;
+  margin-top: 15px;
+  /* Reduced from 40px */
+}
+
+/* ===== STATE TABLE SECTION ===== */
+.stateTableSection {
+  flex: 1;
+  max-width: 400px;
+  height: 100%;
+  /* Fill available height */
+  display: flex;
+  flex-direction: column;
+}
+
+.stateTableCard {
+  width: 100%;
+  height: 100%;
+  background: #FFFFFF;
+  border-radius: 3.545px;
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* Table Header */
+.stateTableHeader {
+  width: 100%;
+  background: #1A73E9;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+}
+
+.tableHeaderCell {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.tableHeaderCell.sortable:hover {
+  opacity: 0.8;
+}
+
+.tableHeaderCell .headerText {
+  color: #FFFFFF;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.tableHeaderCell .sortIcon {
+  color: #FFFFFF;
+  font-size: 14px;
+}
+
+/* Table Body */
+.stateTableBody {
+  width: 100%;
+  flex: 1;
+  /* Take remaining space in table card */
+  position: relative;
+  background: #FFFFFF;
+  overflow: hidden;
+}
+
+.stateTableContent {
+  width: 100%;
+  height: 100%;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Custom scrollbar */
+.stateTableContent::-webkit-scrollbar {
+  width: 6px;
+}
+
+.stateTableContent::-webkit-scrollbar-track {
+  background: #F1F3F4;
+}
+
+.stateTableContent::-webkit-scrollbar-thumb {
+  background: #C1C7CD;
+  border-radius: 3px;
+}
+
+/* Table Rows */
+.stateTableRow {
+  width: 100%;
+  border-bottom: 1px solid #F1F3F4;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 12px 20px;
+  transition: background-color 0.2s ease;
+}
+
+.stateTableRow:hover {
+  background: #F8F9FA;
+}
+
+.stateTableRow:last-child {
+  border-bottom: none;
+}
+
+/* Table Cells */
+.rankCell {
+  width: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #5A6370;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.stateCell {
+  flex: 1;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  color: #363B42;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.schoolsCell {
+  width: 80px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  color: #363B42;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+/* ===== MAP SECTION ===== */
+.mapSection {
+  flex: 1;
+  max-width: 500px;
+  height: 100%;
+  /* Fill available height */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.mapContainer {
+  width: 100%;
+  height: 100%;
+  position: relative;
+
+  border-radius: 3.545px;
+
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.mapImage {
+  width: 100%;
+  height: 160%;
+  max-height: 560px;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.mapPlaceholder {
+  width: 100%;
+  height: 400px;
+  background: #1A73E9;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+/* ===== STATISTICS SECTION ===== */
+.statisticsSection {
+  flex: 1;
+  max-width: 450px;
+  height: 100%;
+  /* Fill available height */
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  /* Reduced from 20px to 12px */
+}
+
+/* Statistics Cards Base */
+.statisticsCard {
+  width: 100%;
+  background: #FFFFFF;
+  border-radius: 3.545px;
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* First card (National) gets more space now */
+.statisticsCard:first-child {
+  flex: 0.75;
+  /* Increased from 0.6 - giving more space to national card */
+}
+
+/* Second card (Impact) gets slightly less space */
+.statisticsCard:last-child {
+  flex: 1.25;
+  /* Reduced from 1.4 - redistributing space */
+}
+
+/* Card Headers */
+.cardHeader {
+  width: 100%;
+  background: #1A73E9;
+  display: flex;
+  flex-direction: column;
+}
+
+.cardTitle {
+  width: 100%;
+  padding: 12px 20px;
+  /* Reduced from 16px to 12px */
+  color: #FFFFFF;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.2;
+  margin: 0;
+}
+
+/* ===== NATIONAL STATISTICS STYLING ===== */
+.nationalStatsContent {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  /* Reduced from 12px */
+  width: 100%;
+  padding: 16px;
+  /* Reduced from 20px */
+  box-sizing: border-box;
+  flex: 1;
+  /* Allow to fill available space */
+  overflow: hidden;
+}
+
+.nationalStatItem {
+  padding: 12px;
+  /* Reduced from 16px */
+  background: var(--White, #FFF);
+  border-radius: 5.317px;
+  box-shadow: 0 3.899px 10.634px -0.886px rgba(222, 222, 222, 0.36);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  /* Reduced from 16px */
+  width: 100%;
+  box-sizing: border-box;
+  flex: 1;
+  /* Allow equal distribution of space */
+  min-height: 0;
+  /* Allow shrinking */
+}
+
+.statCategorySection {
+  flex: 0 0 auto;
+  min-width: 110px;
+  /* Slightly reduced */
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  /* Reduced from 4px */
+}
+
+.statCategory {
+  color: #5A6370;
+  font-size: 13px;
+  /* Reduced from 14px */
+  font-weight: 400;
+  line-height: 1.1;
+  /* Tighter line height */
+}
+
+.statTotal {
+  color: #363B42;
+  font-size: 15px;
+  /* Reduced from 16px */
+  font-weight: 600;
+  line-height: 1.1;
+  /* Tighter line height */
+}
+
+.statBreakdown {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  /* Reduced from 16px */
+  min-width: 0;
+}
+
+.breakdownItem {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  /* Reduced from 4px */
+}
+
+.breakdownLabel {
+  color: #5A6370;
+  font-size: 11px;
+  /* Reduced from 12px */
+  font-weight: 400;
+  line-height: 1.1;
+  /* Tighter line height */
+}
+
+.breakdownValue {
+  color: #363B42;
+  font-size: 13px;
+  /* Reduced from 14px */
+  font-weight: 600;
+  line-height: 1.1;
+  /* Tighter line height */
+}
+
+/* ===== IMPACT METRICS STYLING ===== */
+.impactMetricsContent {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  /* 2 columns */
+  grid-template-rows: 1fr 1fr 1fr;
+  /* 3 rows */
+  gap: 10px;
+  /* Reduced from 8px to 10px for better spacing */
+  padding: 12px;
+  /* Keep padding as is */
+  box-sizing: border-box;
+  flex: 1;
+  /* Fill available space */
+  overflow: hidden;
+  height: 100%;
+  /* Ensure full height usage */
+}
+
+.impactMetricItem {
+  width: 100%;
+  /* Full width within grid cell */
+  padding: 10px;
+  /* Reduced padding for better fit */
+  background: var(--White, #FFF);
+  border-radius: 3.545px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  /* Reduced gap */
+  box-sizing: border-box;
+  min-height: 0;
+  /* Allow shrinking */
+  justify-content: center;
+  /* Center content vertically */
+}
+
+.metricName {
+  color: #363B42;
+  font-size: 13px;
+  /* Reduced from 14px */
+  font-weight: 600;
+  line-height: 1.1;
+  /* Tighter line height */
+}
+
+.metricSingleValue {
+  color: #363B42;
+  font-size: 16px;
+  /* Reduced from 18px */
+  font-weight: 600;
+  line-height: 1.1;
+  /* Tighter line height */
+}
+
+.metricBreakdown {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  /* Further reduced for better fit */
+}
+
+.metricBreakdownItem {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  /* Reduced from 4px */
+}
+
+.metricSubLabel {
+  color: #5A6370;
+  font-size: 11px;
+  /* Reduced from 12px */
+  font-weight: 400;
+  line-height: 1.1;
+  /* Tighter line height */
+}
+
+.metricSubValue {
+  color: #363B42;
+  font-size: 13px;
+  /* Reduced from 14px */
+  font-weight: 600;
+  line-height: 1.1;
+  /* Tighter line height */
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+
+/* Large Desktop (max-width: 1400px) */
+@media (max-width: 1400px) {
+  .schoolAnalysisContainer {
+    padding: 0 40px;
+  }
+
+  .schoolAnalysisContent {
+    gap: 30px;
+  }
+
+  .stateTableSection,
+  .mapSection,
+  .statisticsSection {
+    max-width: 380px;
+  }
+}
+
+/* Medium Desktop (max-width: 1200px) */
+@media (max-width: 1200px) {
+  .schoolAnalysisSection {
+    /* Allow the section to size naturally on narrower viewports */
+    height: auto;
+    min-height: auto;
+  }
+
+  .schoolAnalysisContainer {
+    padding: 0 30px;
+  }
+
+  .schoolAnalysisContent {
+    /* Let content flow vertically instead of forcing viewport height */
+    height: auto;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+  }
+
+  .stateTableSection,
+  .mapSection,
+  .statisticsSection {
+    width: 100%;
+    max-width: 600px;
+    height: 100%;
+    /* Maintain full height for proper viewport fit */
+    min-height: 500px;
+  }
+
+  .stateTableContent {
+    max-height: 400px;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+/* Tablet (max-width: 768px) */
+@media (max-width: 768px) {
+  .schoolAnalysisSection {
+    padding: 40px 0;
+  }
+
+  .schoolAnalysisContainer {
+    padding: 0 20px;
+  }
+
+  .schoolAnalysisTitle {
+    font-size: 20px;
+    padding: 0px 0 15px 0;
+  }
+
+  .schoolAnalysisContent {
+    gap: 20px;
+    margin-top: 20px;
+  }
+
+  .stateTableSection,
+  .mapSection,
+  .statisticsSection {
+    max-width: 100%;
+    min-height: 400px;
+  }
+
+  .mapContainer {
+    height: 350px;
+  }
+
+  .nationalStatItem {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .statBreakdown {
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .breakdownItem {
+    width: calc(50% - 6px);
+  }
+
+  .impactMetricItem {
+    width: 100%;
+  }
+}
+
+/* Mobile (max-width: 480px) */
+@media (max-width: 480px) {
+  .schoolAnalysisTitle {
+    font-size: 18px;
+    padding: 0px 0 10px 0;
+  }
+
+  .schoolAnalysisSection {
+    padding: 30px 0;
+  }
+
+  .tableHeaderCell .headerText {
+    font-size: 14px;
+  }
+
+  .stateCell {
+    font-size: 14px;
+  }
+
+  .schoolsCell {
+    font-size: 12px;
+  }
+
+  .cardTitle {
+    font-size: 14px;
+    padding: 12px 16px;
+  }
+
+  .nationalStatsContent,
+  .impactMetricsContent {
+    padding: 16px;
+  }
+
+  .nationalStatItem,
+  .impactMetricItem {
+    padding: 12px;
+  }
+
+  .breakdownItem {
+    width: 100%;
+  }
+}
+
+/* ===== ADDITIONAL RESPONSIVE TWEAKS ===== */
+@media (max-width: 1024px) {
+  .schoolAnalysisContent {
+    flex-direction: column;
+    gap: 24px;
+    align-items: center;
+  }
+
+  .stateTableSection,
+  .mapSection,
+  .statisticsSection {
+    width: 100%;
+    max-width: 920px;
+  }
+
+  .stateTableBody {
+    height: 360px;
+  }
+
+  .stateTableContent {
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .mapContainer {
+    height: 320px;
+  }
+}
+
+@media (max-width: 768px) {
+  .schoolAnalysisContainer {
+    padding: 0 20px;
+  }
+
+  .schoolAnalysisContent {
+    gap: 16px;
+  }
+
+  .stateTableBody {
+    height: 300px;
+  }
+
+  .mapContainer {
+    height: 240px;
+  }
+
+  .cardTitle {
+    padding: 12px 16px;
+    font-size: 15px;
+  }
+
+  .nationalStatItem {
+    padding: 12px;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .schoolAnalysisContainer {
+    padding: 0 12px;
+  }
+
+  .schoolAnalysisContent {
+    gap: 12px;
+  }
+
+  .stateTableBody {
+    height: 220px;
+  }
+
+  .mapContainer {
+    height: 180px;
+  }
+
+  .stateCell,
+  .rankCell,
+  .schoolsCell {
+    font-size: 13px;
+  }
+
+  .cardTitle {
+    font-size: 14px;
+    padding: 10px 12px;
+  }
+}

@@ -1,0 +1,151 @@
+[
+  {
+    "_id": "68d5919b2a08192714ee6213",
+    "user": {
+      "relationTo": "users",
+      "value": "68d591927d866112a2847606"
+    },
+    "key": "global-siteSettings",
+    "__v": 0,
+    "updatedAt": "2025-10-07T11:19:58.727Z",
+    "value": {
+      "editViewType": "default",
+      "fields": {
+        "footer.usefulLinks.links": {
+          "collapsed": [
+            "68e171e379378729a2a10e4f",
+            "68e171f479378729a2a10e51",
+            "68e171fb79378729a2a10e53",
+            "68e1721179378729a2a10e55",
+            "68e1721979378729a2a10e57"
+          ]
+        },
+        "footer.socialMedia.platforms": {
+          "collapsed": [
+            "68e1722e79378729a2a10e59",
+            "68e1723a79378729a2a10e5b",
+            "68e1724479378729a2a10e5d"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "_id": "68d59f8c2a08192714ee6214",
+    "user": {
+      "relationTo": "users",
+      "value": "68d591927d866112a2847606"
+    },
+    "key": "collection-media",
+    "__v": 0,
+    "updatedAt": "2025-09-25T20:01:16.295Z",
+    "value": {
+      "editViewType": "default"
+    }
+  },
+  {
+    "_id": "68d59fe0cf23b1c2e809c56d",
+    "createdAt": "2025-09-25T20:02:40.958Z",
+    "updatedAt": "2025-09-25T20:02:43.864Z",
+    "user": {
+      "relationTo": "users",
+      "value": "68d591927d866112a2847606"
+    },
+    "key": "collection-pages",
+    "value": {
+      "editViewType": "default"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "68d6d1102a08192714ee6215",
+    "user": {
+      "relationTo": "users",
+      "value": "68d591927d866112a2847606"
+    },
+    "key": "collection-pages-68d5a070cf23b1c2e809c5ad",
+    "__v": 0,
+    "updatedAt": "2025-10-06T18:01:20.562Z",
+    "value": {
+      "fields": {
+        "layout.1.stateTableData.states": {
+          "collapsed": [
+            "68d6cb8dd953cf9230716b09",
+            "68d6d109d953cf9230716b0b",
+            "68d6d125d953cf9230716b0d",
+            "68d6d13fd953cf9230716b0f",
+            "68d6d149d953cf9230716b11",
+            "68d6d155d953cf9230716b13",
+            "68d6d15ed953cf9230716b15",
+            "68d6d1bfd953cf9230716b17",
+            "68d6d1cdd953cf9230716b19",
+            "68d6d1dfd953cf9230716b1b",
+            "68d6d352d953cf9230716b1d",
+            "68d6d372d953cf9230716b1f",
+            "68d6d37ed953cf9230716b21",
+            "68d6d3b3d953cf9230716b23",
+            "68d6d3c3d953cf9230716b25",
+            "68d6d43fd953cf9230716b27",
+            "68d6d853d953cf9230716b29",
+            "68d6d8cdd953cf9230716b2b",
+            "68d6d8d8d953cf9230716b2d",
+            "68d6d8e5d953cf9230716b2f"
+          ]
+        },
+        "layout.2.stats": {
+          "collapsed": [
+            "68d6df26d953cf9230716b3d",
+            "68d6df44d953cf9230716b3f",
+            "68d6df58d953cf9230716b41",
+            "68d6df72d953cf9230716b43"
+          ]
+        },
+        "layout.1.statisticsCards.impactMetrics": {
+          "collapsed": [
+            "68d6eea5bbae145aa065fc3c",
+            "68d6eeb9bbae145aa065fc3e",
+            "68d6eec7bbae145aa065fc40",
+            "68d6eedabbae145aa065fc42",
+            "68d6f0e7bbae145aa065fc44",
+            "68d6f103bbae145aa065fc46"
+          ]
+        },
+        "layout.3.stats": {
+          "collapsed": [
+            "68de8a8041ec9a52f35b14e2",
+            "68de8c0041ec9a52f35b14e4",
+            "68de8c2c41ec9a52f35b14e6",
+            "68de8c6241ec9a52f35b14e8"
+          ]
+        },
+        "layout.3.tabs": {
+          "collapsed": [
+            "68df6829ca6ab3a98412f65e",
+            "68df6a2cca6ab3a98412f660",
+            "68df6a3fca6ab3a98412f662",
+            "68df6a57ca6ab3a98412f664",
+            "68df6ae7ca6ab3a98412f666"
+          ]
+        },
+        "layout.4.upcomingEvents": {
+          "collapsed": [
+            "68e09b3793cf331c5f76975e"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "_id": "68e007c94c90afaa1311c9d2",
+    "user": {
+      "relationTo": "users",
+      "value": "68d591927d866112a2847606"
+    },
+    "key": "collection-events",
+    "__v": 0,
+    "updatedAt": "2025-10-03T17:28:41.585Z",
+    "value": {
+      "editViewType": "default"
+    }
+  }
+]

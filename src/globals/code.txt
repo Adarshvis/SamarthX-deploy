@@ -1,0 +1,792 @@
+<div style={{width: '100%', height: '100%', justifyContent: 'space-between', alignItems: 'center', display: 'inline-flex'}}>
+    <div data-property-1="Default" style={{width: 437.75, height: 735.49, padding: 10.63, background: 'white', boxShadow: '0px 4.400000095367432px 12px -1px rgba(155.13, 155.13, 155.13, 0.36)', borderRadius: 3.54, flexDirection: 'column', justifyContent: 'flex-start', alignItems: 'flex-start', gap: 10.63, display: 'inline-flex'}}>
+        <div style={{width: 416.48, background: 'var(--Primary-Blue500, #1A73E9)', borderRadius: 3.54, borderBottom: '0.89px var(--Grey-Grey100, #F0F0F0) solid', justifyContent: 'space-between', alignItems: 'center', display: 'inline-flex'}}>
+            <div style={{padding: 8.86, justifyContent: 'center', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                <div style={{justifyContent: 'center', display: 'flex', flexDirection: 'column', color: 'var(--White, white)', fontSize: 20, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>State</div>
+            </div>
+            <div style={{padding: 8.86, justifyContent: 'center', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                <div style={{justifyContent: 'center', display: 'flex', flexDirection: 'column', color: 'var(--White, white)', fontSize: 20, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>No.of School</div>
+                <div style={{justifyContent: 'center', display: 'flex', flexDirection: 'column', color: 'var(--White, white)', fontSize: 17.72, fontFamily: 'Font Awesome 6 Pro', fontWeight: '400', wordWrap: 'break-word'}}>angle-down</div>
+            </div>
+        </div>
+        <div style={{width: 416.48, height: 664.60, position: 'relative'}}>
+            <div style={{width: 390.78, height: 665.48, left: 0, top: 0, position: 'absolute', background: 'white', overflow: 'hidden'}}>
+                <div style={{width: 390.78, left: 0, top: 0, position: 'absolute', flexDirection: 'column', justifyContent: 'flex-start', alignItems: 'flex-start', display: 'inline-flex'}}>
+                    <div data-property-1="Default" style={{alignSelf: 'stretch', borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-start', alignItems: 'center', display: 'inline-flex'}}>
+                        <div style={{width: 35.45, padding: 8.86, justifyContent: 'center', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>1.</div>
+                        </div>
+                        <div style={{width: 256.98, padding: 8.86, justifyContent: 'flex-start', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>Uttar Pradesh</div>
+                        </div>
+                        <div style={{flex: '1 1 0', paddingTop: 8.86, paddingBottom: 8.86, paddingLeft: 26.58, paddingRight: 8.86, borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-end', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 20, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>258.1K</div>
+                        </div>
+                    </div>
+                    <div data-property-1="Default" style={{alignSelf: 'stretch', borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-start', alignItems: 'center', display: 'inline-flex'}}>
+                        <div style={{width: 35.45, padding: 8.86, justifyContent: 'center', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>2.</div>
+                        </div>
+                        <div style={{width: 256.98, padding: 8.86, justifyContent: 'flex-start', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>Madhya Pradesh</div>
+                        </div>
+                        <div style={{flex: '1 1 0', paddingTop: 8.86, paddingBottom: 8.86, paddingLeft: 26.58, paddingRight: 8.86, borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-end', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 20, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>125.6K</div>
+                        </div>
+                    </div>
+                    <div data-property-1="Default" style={{alignSelf: 'stretch', borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-start', alignItems: 'center', display: 'inline-flex'}}>
+                        <div style={{width: 35.45, padding: 8.86, justifyContent: 'center', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>3.</div>
+                        </div>
+                        <div style={{width: 256.98, padding: 8.86, justifyContent: 'flex-start', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>Maharashtra</div>
+                        </div>
+                        <div style={{flex: '1 1 0', paddingTop: 8.86, paddingBottom: 8.86, paddingLeft: 26.58, paddingRight: 8.86, borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-end', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 20, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>112.5K</div>
+                        </div>
+                    </div>
+                    <div data-property-1="Default" style={{alignSelf: 'stretch', borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-start', alignItems: 'center', display: 'inline-flex'}}>
+                        <div style={{width: 35.45, padding: 8.86, justifyContent: 'center', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>4.</div>
+                        </div>
+                        <div style={{width: 256.98, padding: 8.86, justifyContent: 'flex-start', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>Bihar</div>
+                        </div>
+                        <div style={{flex: '1 1 0', paddingTop: 8.86, paddingBottom: 8.86, paddingLeft: 26.58, paddingRight: 8.86, borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-end', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 20, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>104.9K</div>
+                        </div>
+                    </div>
+                    <div data-property-1="Default" style={{alignSelf: 'stretch', borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-start', alignItems: 'center', display: 'inline-flex'}}>
+                        <div style={{width: 35.45, padding: 8.86, justifyContent: 'center', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>5.</div>
+                        </div>
+                        <div style={{width: 256.98, padding: 8.86, justifyContent: 'flex-start', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>West Bengal</div>
+                        </div>
+                        <div style={{flex: '1 1 0', paddingTop: 8.86, paddingBottom: 8.86, paddingLeft: 26.58, paddingRight: 8.86, borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-end', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 20, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>99.7K</div>
+                        </div>
+                    </div>
+                    <div data-property-1="Default" style={{alignSelf: 'stretch', borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-start', alignItems: 'center', display: 'inline-flex'}}>
+                        <div style={{width: 35.45, padding: 8.86, justifyContent: 'center', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>6.</div>
+                        </div>
+                        <div style={{width: 256.98, padding: 8.86, justifyContent: 'flex-start', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>Tamil Nadu</div>
+                        </div>
+                        <div style={{flex: '1 1 0', paddingTop: 8.86, paddingBottom: 8.86, paddingLeft: 26.58, paddingRight: 8.86, borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-end', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 20, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>87.2K</div>
+                        </div>
+                    </div>
+                    <div data-property-1="Default" style={{alignSelf: 'stretch', borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-start', alignItems: 'center', display: 'inline-flex'}}>
+                        <div style={{width: 35.45, padding: 8.86, justifyContent: 'center', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>7.</div>
+                        </div>
+                        <div style={{width: 256.98, padding: 8.86, justifyContent: 'flex-start', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>Rajasthan</div>
+                        </div>
+                        <div style={{flex: '1 1 0', paddingTop: 8.86, paddingBottom: 8.86, paddingLeft: 26.58, paddingRight: 8.86, borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-end', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 20, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>83.4K</div>
+                        </div>
+                    </div>
+                    <div data-property-1="Default" style={{alignSelf: 'stretch', borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-start', alignItems: 'center', display: 'inline-flex'}}>
+                        <div style={{width: 35.45, padding: 8.86, justifyContent: 'center', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>8.</div>
+                        </div>
+                        <div style={{width: 256.98, padding: 8.86, justifyContent: 'flex-start', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>Karnataka</div>
+                        </div>
+                        <div style={{flex: '1 1 0', paddingTop: 8.86, paddingBottom: 8.86, paddingLeft: 26.58, paddingRight: 8.86, borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-end', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 20, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>76.5K</div>
+                        </div>
+                    </div>
+                    <div data-property-1="Default" style={{alignSelf: 'stretch', borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-start', alignItems: 'center', display: 'inline-flex'}}>
+                        <div style={{width: 35.45, padding: 8.86, justifyContent: 'center', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>9.</div>
+                        </div>
+                        <div style={{width: 256.98, padding: 8.86, justifyContent: 'flex-start', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>Gujarat</div>
+                        </div>
+                        <div style={{flex: '1 1 0', paddingTop: 8.86, paddingBottom: 8.86, paddingLeft: 26.58, paddingRight: 8.86, borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-end', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 20, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>72.3K</div>
+                        </div>
+                    </div>
+                    <div data-property-1="Default" style={{alignSelf: 'stretch', borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-start', alignItems: 'center', display: 'inline-flex'}}>
+                        <div style={{width: 35.45, padding: 8.86, justifyContent: 'center', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>10.</div>
+                        </div>
+                        <div style={{width: 256.98, padding: 8.86, justifyContent: 'flex-start', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>Odisha</div>
+                        </div>
+                        <div style={{flex: '1 1 0', paddingTop: 8.86, paddingBottom: 8.86, paddingLeft: 26.58, paddingRight: 8.86, borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-end', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 20, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>65.8K</div>
+                        </div>
+                    </div>
+                    <div data-property-1="Default" style={{alignSelf: 'stretch', borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-start', alignItems: 'center', display: 'inline-flex'}}>
+                        <div style={{width: 35.45, padding: 8.86, justifyContent: 'center', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>11.</div>
+                        </div>
+                        <div style={{width: 256.98, padding: 8.86, justifyContent: 'flex-start', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>Kerala</div>
+                        </div>
+                        <div style={{flex: '1 1 0', paddingTop: 8.86, paddingBottom: 8.86, paddingLeft: 26.58, paddingRight: 8.86, borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-end', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 20, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>58.4K</div>
+                        </div>
+                    </div>
+                    <div data-property-1="Default" style={{alignSelf: 'stretch', borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-start', alignItems: 'center', display: 'inline-flex'}}>
+                        <div style={{width: 35.45, padding: 8.86, justifyContent: 'center', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>12.</div>
+                        </div>
+                        <div style={{width: 256.98, padding: 8.86, justifyContent: 'flex-start', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>Telangana</div>
+                        </div>
+                        <div style={{flex: '1 1 0', paddingTop: 8.86, paddingBottom: 8.86, paddingLeft: 26.58, paddingRight: 8.86, borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-end', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 20, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>53.1K</div>
+                        </div>
+                    </div>
+                    <div data-property-1="Default" style={{alignSelf: 'stretch', borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-start', alignItems: 'center', display: 'inline-flex'}}>
+                        <div style={{width: 35.45, padding: 8.86, justifyContent: 'center', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>13.</div>
+                        </div>
+                        <div style={{width: 256.98, padding: 8.86, justifyContent: 'flex-start', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>Andhra Pradesh</div>
+                        </div>
+                        <div style={{flex: '1 1 0', paddingTop: 8.86, paddingBottom: 8.86, paddingLeft: 26.58, paddingRight: 8.86, borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-end', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 20, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>49.0K</div>
+                        </div>
+                    </div>
+                    <div data-property-1="Default" style={{alignSelf: 'stretch', borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-start', alignItems: 'center', display: 'inline-flex'}}>
+                        <div style={{width: 35.45, padding: 8.86, justifyContent: 'center', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>14.</div>
+                        </div>
+                        <div style={{width: 256.98, padding: 8.86, justifyContent: 'flex-start', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>Haryana</div>
+                        </div>
+                        <div style={{flex: '1 1 0', paddingTop: 8.86, paddingBottom: 8.86, paddingLeft: 26.58, paddingRight: 8.86, borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-end', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 20, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>45.6K</div>
+                        </div>
+                    </div>
+                    <div data-property-1="Default" style={{alignSelf: 'stretch', borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-start', alignItems: 'center', display: 'inline-flex'}}>
+                        <div style={{width: 35.45, padding: 8.86, justifyContent: 'center', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>15.</div>
+                        </div>
+                        <div style={{width: 256.98, padding: 8.86, justifyContent: 'flex-start', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>Punjab</div>
+                        </div>
+                        <div style={{flex: '1 1 0', paddingTop: 8.86, paddingBottom: 8.86, paddingLeft: 26.58, paddingRight: 8.86, borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-end', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 20, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>43.8K</div>
+                        </div>
+                    </div>
+                    <div data-property-1="Default" style={{alignSelf: 'stretch', borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-start', alignItems: 'center', display: 'inline-flex'}}>
+                        <div style={{width: 35.45, padding: 8.86, justifyContent: 'center', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>16.</div>
+                        </div>
+                        <div style={{width: 256.98, padding: 8.86, justifyContent: 'flex-start', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>Uttarakhand</div>
+                        </div>
+                        <div style={{flex: '1 1 0', paddingTop: 8.86, paddingBottom: 8.86, paddingLeft: 26.58, paddingRight: 8.86, borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-end', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 20, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>39.2K</div>
+                        </div>
+                    </div>
+                    <div data-property-1="Default" style={{alignSelf: 'stretch', borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-start', alignItems: 'center', display: 'inline-flex'}}>
+                        <div style={{width: 35.45, padding: 8.86, justifyContent: 'center', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>17.</div>
+                        </div>
+                        <div style={{width: 256.98, padding: 8.86, justifyContent: 'flex-start', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>Himachal Pradesh</div>
+                        </div>
+                        <div style={{flex: '1 1 0', paddingTop: 8.86, paddingBottom: 8.86, paddingLeft: 26.58, paddingRight: 8.86, borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-end', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 20, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>37.5K</div>
+                        </div>
+                    </div>
+                    <div data-property-1="Default" style={{alignSelf: 'stretch', borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-start', alignItems: 'center', display: 'inline-flex'}}>
+                        <div style={{width: 35.45, padding: 8.86, justifyContent: 'center', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>18.</div>
+                        </div>
+                        <div style={{width: 256.98, padding: 8.86, justifyContent: 'flex-start', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>Chhattisgarh</div>
+                        </div>
+                        <div style={{flex: '1 1 0', paddingTop: 8.86, paddingBottom: 8.86, paddingLeft: 26.58, paddingRight: 8.86, borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-end', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 20, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>35.4K</div>
+                        </div>
+                    </div>
+                    <div data-property-1="Default" style={{alignSelf: 'stretch', borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-start', alignItems: 'center', display: 'inline-flex'}}>
+                        <div style={{width: 35.45, padding: 8.86, justifyContent: 'center', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>19.</div>
+                        </div>
+                        <div style={{width: 256.98, padding: 8.86, justifyContent: 'flex-start', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>Jammu and Kashmir</div>
+                        </div>
+                        <div style={{flex: '1 1 0', paddingTop: 8.86, paddingBottom: 8.86, paddingLeft: 26.58, paddingRight: 8.86, borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-end', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 20, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>32.1K</div>
+                        </div>
+                    </div>
+                    <div data-property-1="Default" style={{alignSelf: 'stretch', borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-start', alignItems: 'center', display: 'inline-flex'}}>
+                        <div style={{width: 35.45, padding: 8.86, justifyContent: 'center', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>20.</div>
+                        </div>
+                        <div style={{width: 256.98, padding: 8.86, justifyContent: 'flex-start', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>Assam</div>
+                        </div>
+                        <div style={{flex: '1 1 0', paddingTop: 8.86, paddingBottom: 8.86, paddingLeft: 26.58, paddingRight: 8.86, borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-end', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 20, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>30.8K</div>
+                        </div>
+                    </div>
+                    <div data-property-1="Default" style={{alignSelf: 'stretch', borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-start', alignItems: 'center', display: 'inline-flex'}}>
+                        <div style={{width: 35.45, padding: 8.86, justifyContent: 'center', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>21.</div>
+                        </div>
+                        <div style={{width: 256.98, padding: 8.86, justifyContent: 'flex-start', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>Nagaland</div>
+                        </div>
+                        <div style={{flex: '1 1 0', paddingTop: 8.86, paddingBottom: 8.86, paddingLeft: 26.58, paddingRight: 8.86, borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-end', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 20, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>28.6K</div>
+                        </div>
+                    </div>
+                    <div data-property-1="Default" style={{alignSelf: 'stretch', borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-start', alignItems: 'center', display: 'inline-flex'}}>
+                        <div style={{width: 35.45, padding: 8.86, justifyContent: 'center', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>22.</div>
+                        </div>
+                        <div style={{width: 256.98, padding: 8.86, justifyContent: 'flex-start', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>Meghalaya</div>
+                        </div>
+                        <div style={{flex: '1 1 0', paddingTop: 8.86, paddingBottom: 8.86, paddingLeft: 26.58, paddingRight: 8.86, borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-end', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 20, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>26.9K</div>
+                        </div>
+                    </div>
+                    <div data-property-1="Default" style={{alignSelf: 'stretch', borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-start', alignItems: 'center', display: 'inline-flex'}}>
+                        <div style={{width: 35.45, padding: 8.86, justifyContent: 'center', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>23.</div>
+                        </div>
+                        <div style={{width: 256.98, padding: 8.86, justifyContent: 'flex-start', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>Tripura</div>
+                        </div>
+                        <div style={{flex: '1 1 0', paddingTop: 8.86, paddingBottom: 8.86, paddingLeft: 26.58, paddingRight: 8.86, borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-end', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 20, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>24.5K</div>
+                        </div>
+                    </div>
+                    <div data-property-1="Default" style={{alignSelf: 'stretch', borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-start', alignItems: 'center', display: 'inline-flex'}}>
+                        <div style={{width: 35.45, padding: 8.86, justifyContent: 'center', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>24.</div>
+                        </div>
+                        <div style={{width: 256.98, padding: 8.86, justifyContent: 'flex-start', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>Sikkim</div>
+                        </div>
+                        <div style={{flex: '1 1 0', paddingTop: 8.86, paddingBottom: 8.86, paddingLeft: 26.58, paddingRight: 8.86, borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-end', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 20, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>22.3K</div>
+                        </div>
+                    </div>
+                    <div data-property-1="Default" style={{alignSelf: 'stretch', borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-start', alignItems: 'center', display: 'inline-flex'}}>
+                        <div style={{width: 35.45, padding: 8.86, justifyContent: 'center', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>25.</div>
+                        </div>
+                        <div style={{width: 256.98, padding: 8.86, justifyContent: 'flex-start', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>Goa</div>
+                        </div>
+                        <div style={{flex: '1 1 0', paddingTop: 8.86, paddingBottom: 8.86, paddingLeft: 26.58, paddingRight: 8.86, borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-end', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 20, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>20.1K</div>
+                        </div>
+                    </div>
+                    <div data-property-1="Default" style={{alignSelf: 'stretch', borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-start', alignItems: 'center', display: 'inline-flex'}}>
+                        <div style={{width: 35.45, padding: 8.86, justifyContent: 'center', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>26.</div>
+                        </div>
+                        <div style={{width: 256.98, padding: 8.86, justifyContent: 'flex-start', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>Manipur</div>
+                        </div>
+                        <div style={{flex: '1 1 0', paddingTop: 8.86, paddingBottom: 8.86, paddingLeft: 26.58, paddingRight: 8.86, borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-end', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 20, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>18.7K</div>
+                        </div>
+                    </div>
+                    <div data-property-1="Default" style={{alignSelf: 'stretch', borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-start', alignItems: 'center', display: 'inline-flex'}}>
+                        <div style={{width: 35.45, padding: 8.86, justifyContent: 'center', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>27.</div>
+                        </div>
+                        <div style={{width: 256.98, padding: 8.86, justifyContent: 'flex-start', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>Mizoram</div>
+                        </div>
+                        <div style={{flex: '1 1 0', paddingTop: 8.86, paddingBottom: 8.86, paddingLeft: 26.58, paddingRight: 8.86, borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-end', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 20, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>16.4K</div>
+                        </div>
+                    </div>
+                    <div data-property-1="Default" style={{alignSelf: 'stretch', borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-start', alignItems: 'center', display: 'inline-flex'}}>
+                        <div style={{width: 35.45, padding: 8.86, justifyContent: 'center', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>28.</div>
+                        </div>
+                        <div style={{width: 256.98, padding: 8.86, justifyContent: 'flex-start', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>Arunachal Pradesh</div>
+                        </div>
+                        <div style={{flex: '1 1 0', paddingTop: 8.86, paddingBottom: 8.86, paddingLeft: 26.58, paddingRight: 8.86, borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-end', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 20, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>14.9K</div>
+                        </div>
+                    </div>
+                    <div data-property-1="Default" style={{alignSelf: 'stretch', borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-start', alignItems: 'center', display: 'inline-flex'}}>
+                        <div style={{width: 35.45, padding: 8.86, justifyContent: 'center', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>29.</div>
+                        </div>
+                        <div style={{width: 256.98, padding: 8.86, justifyContent: 'flex-start', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>Lakshadweep</div>
+                        </div>
+                        <div style={{flex: '1 1 0', paddingTop: 8.86, paddingBottom: 8.86, paddingLeft: 26.58, paddingRight: 8.86, borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-end', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 20, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>12.6K</div>
+                        </div>
+                    </div>
+                    <div data-property-1="Default" style={{alignSelf: 'stretch', borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-start', alignItems: 'center', display: 'inline-flex'}}>
+                        <div style={{width: 35.45, padding: 8.86, justifyContent: 'center', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>30.</div>
+                        </div>
+                        <div style={{width: 256.98, padding: 8.86, justifyContent: 'flex-start', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>Andaman and Nicobar Islands</div>
+                        </div>
+                        <div style={{flex: '1 1 0', paddingTop: 8.86, paddingBottom: 8.86, paddingLeft: 26.58, paddingRight: 8.86, borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-end', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 20, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>10.5K</div>
+                        </div>
+                    </div>
+                    <div data-property-1="Default" style={{alignSelf: 'stretch', borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-start', alignItems: 'center', display: 'inline-flex'}}>
+                        <div style={{width: 35.45, padding: 8.86, justifyContent: 'center', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>31.</div>
+                        </div>
+                        <div style={{width: 256.98, padding: 8.86, justifyContent: 'flex-start', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>Chandigarh</div>
+                        </div>
+                        <div style={{flex: '1 1 0', paddingTop: 8.86, paddingBottom: 8.86, paddingLeft: 26.58, paddingRight: 8.86, borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-end', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 20, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>9.4K</div>
+                        </div>
+                    </div>
+                    <div data-property-1="Default" style={{alignSelf: 'stretch', borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-start', alignItems: 'center', display: 'inline-flex'}}>
+                        <div style={{width: 35.45, padding: 8.86, justifyContent: 'center', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>32.</div>
+                        </div>
+                        <div style={{width: 256.98, padding: 8.86, justifyContent: 'flex-start', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>Dadra and Nagar Haveli</div>
+                        </div>
+                        <div style={{flex: '1 1 0', paddingTop: 8.86, paddingBottom: 8.86, paddingLeft: 26.58, paddingRight: 8.86, borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-end', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 20, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>8.2K</div>
+                        </div>
+                    </div>
+                    <div data-property-1="Default" style={{alignSelf: 'stretch', borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-start', alignItems: 'center', display: 'inline-flex'}}>
+                        <div style={{width: 35.45, padding: 8.86, justifyContent: 'center', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>33.</div>
+                        </div>
+                        <div style={{width: 256.98, padding: 8.86, justifyContent: 'flex-start', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>Daman and Diu</div>
+                        </div>
+                        <div style={{flex: '1 1 0', paddingTop: 8.86, paddingBottom: 8.86, paddingLeft: 26.58, paddingRight: 8.86, borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-end', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 20, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>7.8K</div>
+                        </div>
+                    </div>
+                    <div data-property-1="Default" style={{alignSelf: 'stretch', borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-start', alignItems: 'center', display: 'inline-flex'}}>
+                        <div style={{width: 35.45, padding: 8.86, justifyContent: 'center', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>34.</div>
+                        </div>
+                        <div style={{width: 256.98, padding: 8.86, justifyContent: 'flex-start', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>Puducherry</div>
+                        </div>
+                        <div style={{flex: '1 1 0', paddingTop: 8.86, paddingBottom: 8.86, paddingLeft: 26.58, paddingRight: 8.86, borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-end', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 20, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>6.5K</div>
+                        </div>
+                    </div>
+                    <div data-property-1="Default" style={{alignSelf: 'stretch', borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-start', alignItems: 'center', display: 'inline-flex'}}>
+                        <div style={{width: 35.45, padding: 8.86, justifyContent: 'center', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>35.</div>
+                        </div>
+                        <div style={{width: 256.98, padding: 8.86, justifyContent: 'flex-start', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>Lakshadweep</div>
+                        </div>
+                        <div style={{flex: '1 1 0', paddingTop: 8.86, paddingBottom: 8.86, paddingLeft: 26.58, paddingRight: 8.86, borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-end', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 20, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>5.3K</div>
+                        </div>
+                    </div>
+                    <div data-property-1="Default" style={{alignSelf: 'stretch', borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-start', alignItems: 'center', display: 'inline-flex'}}>
+                        <div style={{width: 35.45, padding: 8.86, justifyContent: 'center', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>36.</div>
+                        </div>
+                        <div style={{width: 256.98, padding: 8.86, justifyContent: 'flex-start', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 15.95, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>NCT of Delhi</div>
+                        </div>
+                        <div style={{flex: '1 1 0', paddingTop: 8.86, paddingBottom: 8.86, paddingLeft: 26.58, paddingRight: 8.86, borderBottom: '0.89px #F0F0F0 solid', justifyContent: 'flex-end', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                            <div style={{textAlign: 'center', color: 'var(--Grey-Grey900, #363B42)', fontSize: 20, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>4.1K</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div style={{width: 5.32, height: 664.60, left: 408.51, top: 0, position: 'absolute', background: 'var(--Grey-Grey200, #D8DBDF)', borderRadius: 8.86}} />
+            <div style={{width: 10.63, height: 332.30, left: 405.85, top: 0, position: 'absolute', background: 'var(--Grey-Grey300, #BEC4CC)', borderRadius: 13.29}} />
+        </div>
+    </div>
+    <div style={{width: 460.79, height: 517.89, justifyContent: 'flex-start', alignItems: 'center', gap: 50.35, display: 'flex'}}>
+        <div data-property-1="Frame 70" style={{width: 460.79, height: 517.89, position: 'relative'}}>
+            <div style={{width: 3.98, height: 5.31, left: 204.53, top: 448.68, position: 'absolute', color: 'black', fontSize: 1.98, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>5</div>
+            <div style={{width: 42.49, height: 9.30, left: 104.86, top: 421.57, position: 'absolute', color: 'white', fontSize: 2.97, fontFamily: 'Noto Sans', fontWeight: '700', wordWrap: 'break-word'}}>Karnataka</div>
+            <div style={{width: 5.31, height: 9.30, left: 123.59, top: 428.74, position: 'absolute', color: 'white', fontSize: 2.97, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>9</div>
+            <div data-property-1="Default" style={{width: 111.23, height: 84.38, left: 78.63, top: 0, position: 'absolute'}}>
+                <div style={{width: 111.23, height: 84.38, left: 0, top: 0, position: 'absolute', background: '#5479BB', outline: '0.04px white solid', outlineOffset: '-0.02px'}} />
+                <div style={{width: 32.99, height: 32.99, left: 60.49, top: 33.54, position: 'absolute', background: '#5479BB', borderRadius: 9999}} />
+                <div style={{width: 25.29, height: 25.29, left: 17.60, top: 5.50, position: 'absolute', background: '#5479BB', borderRadius: 9999}} />
+                <div style={{width: 25.29, height: 25.29, left: 43.44, top: 25.84, position: 'absolute', background: '#5479BB', borderRadius: 9999}} />
+            </div>
+            <div data-property-1="Default" style={{width: 47.52, height: 50.62, left: 90.73, top: 33.82, position: 'absolute'}}>
+                <div style={{width: 47.52, height: 50.62, left: 0, top: 0, position: 'absolute', background: '#2A3B95', outline: '0.04px white solid', outlineOffset: '-0.02px'}} />
+                <div style={{width: 24.74, height: 24.74, left: 2.20, top: 9.35, position: 'absolute', background: '#2A3B95', borderRadius: 9999}} />
+                <div style={{width: 16.50, height: 16.50, left: 21.99, top: 23.09, position: 'absolute', background: '#2A3B95', borderRadius: 9999}} />
+                <div style={{width: 12.65, height: 12.65, left: 18.70, top: 34.64, position: 'absolute', background: '#2A3B95', borderRadius: 9999}} />
+            </div>
+            <div data-property-1="Frame 69" style={{width: 48.48, height: 49.52, left: 120.97, top: 70.38, position: 'absolute'}}>
+                <div style={{width: 48.48, height: 49.52, left: 0, top: 0, position: 'absolute', background: '#5479BB', outline: '0.04px white solid', outlineOffset: '-0.02px'}} />
+                <div style={{width: 18.15, height: 18.15, left: 6.05, top: 6.60, position: 'absolute', background: '#5479BB', borderRadius: 9999}} />
+                <div style={{width: 18.15, height: 18.15, left: 20.35, top: 11, position: 'absolute', background: '#5479BB', borderRadius: 9999}} />
+                <div style={{width: 15.40, height: 15.40, left: 16.50, top: 24.74, position: 'absolute', background: '#5479BB', borderRadius: 9999}} />
+                <div style={{width: 13.20, height: 13.20, left: 31.34, top: 20.34, position: 'absolute', background: '#5479BB', borderRadius: 9999}} />
+            </div>
+            <div data-property-1="Frame 69" style={{width: 46.17, height: 51.87, left: 93.48, top: 81.93, position: 'absolute'}}>
+                <div style={{width: 46.17, height: 51.87, left: 0, top: 0, position: 'absolute', background: '#87A6BF', outline: '0.04px white solid', outlineOffset: '-0.02px'}} />
+                <div style={{width: 17.05, height: 17.05, left: 13.75, top: 10.45, position: 'absolute', background: '#87A6BF'}} />
+                <div style={{width: 15.95, height: 15.95, left: 12.10, top: 27.49, position: 'absolute', background: '#87A6BF'}} />
+                <div style={{width: 9.90, height: 9.90, left: 3.30, top: 33.54, position: 'absolute', background: '#87A6BF'}} />
+                <div style={{width: 9.90, height: 9.90, left: 28.59, top: 22.54, position: 'absolute', background: '#87A6BF'}} />
+                <div style={{width: 9.90, height: 9.90, left: 26.39, top: 27.49, position: 'absolute', background: '#87A6BF'}} />
+                <div style={{width: 9.90, height: 9.90, left: 23.09, top: 37.39, position: 'absolute', background: '#87A6BF'}} />
+            </div>
+            <div data-property-1="Frame 69" style={{width: 51.79, height: 46.22, left: 151.21, top: 103.37, position: 'absolute'}}>
+                <div style={{width: 51.79, height: 46.22, left: 0, top: 0, position: 'absolute', background: '#34459F', outline: '0.04px white solid', outlineOffset: '-0.02px'}} />
+                <div style={{width: 20.89, height: 20.35, left: 5.50, top: 5.50, position: 'absolute', background: '#34459F'}} />
+                <div style={{width: 22.54, height: 21.99, left: 13.75, top: 8.80, position: 'absolute', background: '#34459F'}} />
+                <div style={{width: 19.25, height: 19.25, left: 20.35, top: 18.70, position: 'absolute', background: '#34459F'}} />
+                <div style={{width: 8.80, height: 8.80, left: 35.74, top: 17.05, position: 'absolute', background: '#34459F'}} />
+            </div>
+            <div data-property-1="Frame 69" style={{width: 47.19, height: 56, left: 102.28, top: 112.17, position: 'absolute'}}>
+                <div style={{width: 47.19, height: 56, left: 0.01, top: 0.19, position: 'absolute', background: '#5479BB', outline: '0.04px white solid', outlineOffset: '-0.02px'}} />
+                <div style={{width: 19.25, height: 18.15, left: 17.05, top: 20.89, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 15.40, height: 14.30, left: 24.74, top: 31.89, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 8.80, height: 8.25, left: 30.24, top: 14.85, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 6.60, height: 6.05, left: 35.19, top: 9.90, position: 'absolute', background: '#5479BB'}} />
+            </div>
+            <div data-property-1="Frame 69" style={{width: 2.75, height: 2.75, left: 144.61, top: 149.84, position: 'absolute'}}>
+                <div style={{width: 2.75, height: 2.75, left: 0, top: 0, position: 'absolute', background: '#508CDB', borderRadius: 9999, border: '0.04px white solid'}} />
+            </div>
+            <div data-property-1="Frame 69" style={{width: 137.74, height: 124.24, left: 21.99, top: 124.82, position: 'absolute'}}>
+                <div style={{width: 137.74, height: 124.24, left: 0, top: 0, position: 'absolute', background: '#5479BB', outline: '0.04px white solid', outlineOffset: '-0.02px'}} />
+                <div style={{width: 104.47, height: 29.14, left: 9.90, top: 43.44, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 86.88, height: 16.50, left: 20.35, top: 71.48, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 21.44, height: 16.50, left: 57.74, top: 86.88, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 10.45, height: 16.50, left: 101.18, top: 85.23, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 15.95, height: 16.50, left: 63.23, top: 100.08, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 51.69, height: 16.50, left: 44.54, top: 28.04, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 31.34, height: 12.65, left: 57.74, top: 16.50, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 14.85, height: 12.65, left: 63.23, top: 4.95, position: 'absolute', background: '#5479BB'}} />
+            </div>
+            <div data-property-1="Frame 69" style={{width: 117.92, height: 113.84, left: 142.97, top: 121.52, position: 'absolute'}}>
+                <div style={{width: 117.92, height: 113.84, left: 0, top: 0, position: 'absolute', background: '#39447B', outline: '0.04px white solid', outlineOffset: '-0.02px'}} />
+                <div style={{width: 33.54, height: 20.89, left: 8.80, top: 30.79, position: 'absolute', background: '#39447B'}} />
+                <div style={{width: 13.20, height: 18.70, left: 7.15, top: 15.95, position: 'absolute', background: '#39447B'}} />
+                <div style={{width: 33.54, height: 20.89, left: 34.09, top: 41.24, position: 'absolute', background: '#39447B'}} />
+                <div style={{width: 33.54, height: 29.69, left: 31.89, top: 57.19, position: 'absolute', background: '#39447B'}} />
+                <div style={{width: 33.54, height: 36.29, left: 62.68, top: 53.89, position: 'absolute', background: '#39447B'}} />
+            </div>
+            <div data-property-1="Default Guj" style={{width: 95.88, height: 82.06, left: 0.55, top: 218.85, position: 'absolute'}}>
+                <div style={{width: 95.88, height: 82.06, left: 0, top: 0, position: 'absolute', background: '#5479BB', outline: '0.04px white solid', outlineOffset: '-0.02px'}} />
+                <div style={{width: 40.69, height: 28.04, left: 33.54, top: 7.70, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 28.59, height: 21.99, left: 28.59, top: 35.19, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 12.65, height: 26.39, left: 72.03, top: 28.04, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 7.15, height: 26.39, left: 69.28, top: 51.69, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 9.35, height: 14.85, left: 20.35, top: 38.49, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 23.09, height: 14.85, left: 26.94, top: 47.29, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 7.15, height: 26.39, left: 74.78, top: 42.89, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 30.24, height: 17.05, left: 6.60, top: 7.70, position: 'absolute', background: '#5479BB'}} />
+            </div>
+            <div data-property-1="Default Bihar" style={{width: 76.31, height: 53.94, left: 242.22, top: 172.11, position: 'absolute'}}>
+                <div style={{width: 76.31, height: 53.94, left: 0, top: 0, position: 'absolute', background: '#9AB5D6', outline: '0.04px white solid', outlineOffset: '-0.02px'}} />
+                <div style={{width: 12.65, height: 14.30, left: 15.95, top: 11.55, position: 'absolute', background: '#9AB5D6'}} />
+                <div style={{width: 33.54, height: 26.39, left: 25.29, top: 17.60, position: 'absolute', background: '#9AB5D6'}} />
+                <div style={{width: 24.74, height: 15.95, left: 10.45, top: 33.54, position: 'absolute', background: '#9AB5D6'}} />
+                <div style={{width: 24.74, height: 15.95, left: 44.54, top: 18.15, position: 'absolute', background: '#9AB5D6'}} />
+            </div>
+            <div data-property-1="Default" style={{width: 141.90, height: 100.78, left: 90.73, top: 184.04, position: 'absolute'}}>
+                <div style={{width: 141.90, height: 100.78, left: 0, top: 0, position: 'absolute', background: '#90ABC7', outline: '0.04px white solid', outlineOffset: '-0.02px'}} />
+                <div style={{width: 13.20, height: 76.98, left: 55.54, top: 12.26, position: 'absolute', background: '#90ABC7'}} />
+                <div style={{width: 7.15, height: 53.34, left: 15.95, top: 38.66, position: 'absolute', background: '#90ABC7'}} />
+                <div style={{width: 7.15, height: 47.84, left: 33.54, top: 49.10, position: 'absolute', background: '#90ABC7'}} />
+                <div style={{width: 8.65, height: 32.68, left: 71.15, top: 1.27, position: 'absolute', transform: 'rotate(58deg)', transformOrigin: 'top left', background: '#90ABC7'}} />
+                <div style={{width: 40.14, height: 40.69, left: 67.08, top: 50.20, position: 'absolute', background: '#90ABC7'}} />
+                <div style={{width: 40.14, height: 40.69, left: 82.48, top: 34.81, position: 'absolute', background: '#90ABC7'}} />
+                <div style={{width: 37.94, height: 38.49, left: 34.64, top: 50.75, position: 'absolute', background: '#90ABC7'}} />
+                <div style={{width: 32.99, height: 30.79, left: 12.10, top: 60.10, position: 'absolute', background: '#90ABC7'}} />
+            </div>
+            <div data-property-1="Default" style={{width: 66.36, height: 112.04, left: 193, top: 232.59, position: 'absolute'}}>
+                <div style={{width: 66.36, height: 112.04, left: 0, top: 0, position: 'absolute', background: '#5479BB', outline: '0.04px white solid', outlineOffset: '-0.02px'}} />
+                <div style={{width: 12.10, height: 58.84, left: 12.10, top: 40.69, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 19.25, height: 36.84, left: 32.44, top: 6.05, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 8.80, height: 14.85, left: 48.94, top: 13.75, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 8.80, height: 14.85, left: 38.49, top: 35.19, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 8.80, height: 42.34, left: 24.19, top: 25.84, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 8.80, height: 14.85, left: 28.04, top: 37.94, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 7.15, height: 25.84, left: 6.05, top: 51.69, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 12.10, height: 9.90, left: 3.85, top: 87.43, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 12.10, height: 5.50, left: 9.35, top: 97.33, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 4.40, height: 13.75, left: 23.64, top: 81.93, position: 'absolute', background: '#5479BB'}} />
+            </div>
+            <div data-property-1="Default" style={{width: 67.87, height: 72.13, left: 141.32, top: 307.38, position: 'absolute'}}>
+                <div style={{width: 67.87, height: 72.13, left: 0, top: 0, position: 'absolute', background: '#5479BB', outline: '0.04px white solid', outlineOffset: '-0.02px'}} />
+                <div style={{width: 23.09, height: 32.44, left: 7.15, top: 31.34, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 36.29, height: 16.50, left: 22.54, top: 31.34, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 23.09, height: 30.24, left: 17.60, top: 9.35, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 9.78, height: 21.13, left: 32.62, top: 22.23, position: 'absolute', transform: 'rotate(-43deg)', transformOrigin: 'top left', background: '#5479BB'}} />
+                <div style={{width: 9.78, height: 21.13, left: 30.18, top: 58.62, position: 'absolute', transform: 'rotate(-120deg)', transformOrigin: 'top left', background: '#5479BB'}} />
+                <div style={{width: 9.78, height: 23.49, left: 17.30, top: 34.76, position: 'absolute', transform: 'rotate(-158deg)', transformOrigin: 'top left', background: '#5479BB'}} />
+            </div>
+            <div data-property-1="Default" style={{width: 136.94, height: 111.06, left: 65.43, top: 268.88, position: 'absolute'}}>
+                <div style={{width: 136.94, height: 111.06, left: 0, top: 0, position: 'absolute', background: '#464E9D', outline: '0.04px white solid', outlineOffset: '-0.02px'}} />
+                <div style={{width: 102.82, height: 18.70, left: 23.64, top: 17.60, position: 'absolute', background: '#464E9D'}} />
+                <div style={{width: 23.09, height: 24.74, left: 17.60, top: 26.39, position: 'absolute', background: '#464E9D'}} />
+                <div style={{width: 75.88, height: 9.90, left: 12.10, top: 106.12, position: 'absolute', transform: 'rotate(-90deg)', transformOrigin: 'top left', background: '#464E9D'}} />
+                <div style={{width: 76.83, height: 39.34, left: 6.02, top: 59.88, position: 'absolute', transform: 'rotate(-36deg)', transformOrigin: 'top left', background: '#464E9D'}} />
+            </div>
+            <div style={{width: 98.19, height: 84.39, left: 212.25, top: 258.99, position: 'absolute'}}>
+                <div style={{width: 98.19, height: 84.39, left: 0, top: 0, position: 'absolute', background: '#5479BB', outline: '0.04px white solid', outlineOffset: '-0.02px'}} />
+                <div style={{width: 15.95, height: 51.69, left: 37.94, top: 8.25, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 4.50, height: 21.40, left: 18.17, top: 64.55, position: 'absolute', transform: 'rotate(46deg)', transformOrigin: 'top left', background: '#5479BB'}} />
+                <div style={{width: 17.01, height: 21.40, left: 27.60, top: 43.99, position: 'absolute', transform: 'rotate(46deg)', transformOrigin: 'top left', background: '#5479BB'}} />
+                <div style={{width: 14.29, height: 28.06, left: 38.97, top: 20.94, position: 'absolute', transform: 'rotate(55deg)', transformOrigin: 'top left', background: '#5479BB'}} />
+                <div style={{width: 17.01, height: 11.17, left: 80.93, top: 3.30, position: 'absolute', transform: 'rotate(46deg)', transformOrigin: 'top left', background: '#5479BB'}} />
+                <div style={{width: 18.02, height: 15.60, left: 52.57, top: 8.25, position: 'absolute', transform: 'rotate(10deg)', transformOrigin: 'top left', background: '#5479BB'}} />
+                <div style={{width: 8.18, height: 51.27, left: 82.80, top: 27.65, position: 'absolute', transform: 'rotate(53deg)', transformOrigin: 'top left', background: '#5479BB'}} />
+                <div style={{width: 65.19, height: 22.77, left: 21.44, top: 42.95, position: 'absolute', transform: 'rotate(-32deg)', transformOrigin: 'top left', background: '#5479BB'}} />
+            </div>
+            <div data-property-1="Default" style={{width: 71.88, height: 59.04, left: 243.04, top: 208.40, position: 'absolute'}}>
+                <div style={{width: 71.88, height: 59.04, left: 0, top: 0, position: 'absolute', background: '#87A6BF', outline: '0.04px white solid', outlineOffset: '-0.02px'}} />
+                <div style={{width: 38.49, height: 9.90, left: 7.70, top: 19.80, position: 'absolute', background: '#87A6BF'}} />
+                <div style={{width: 13.20, height: 12.10, left: 29.69, top: 43.99, position: 'absolute', background: '#87A6BF'}} />
+                <div style={{width: 27.02, height: 7.66, left: 39.59, top: 21.41, position: 'absolute', transform: 'rotate(-19deg)', transformOrigin: 'top left', background: '#87A6BF'}} />
+                <div style={{width: 20.99, height: 7.66, left: 23.85, top: 19.53, position: 'absolute', transform: 'rotate(-19deg)', transformOrigin: 'top left', background: '#87A6BF'}} />
+                <div style={{width: 13.25, height: 7.66, left: 62.13, top: 17.10, position: 'absolute', transform: 'rotate(-88deg)', transformOrigin: 'top left', background: '#87A6BF'}} />
+                <div style={{width: 16.75, height: 4.08, left: 50.04, top: 51.14, position: 'absolute', transform: 'rotate(-147deg)', transformOrigin: 'top left', background: '#87A6BF'}} />
+                <div style={{width: 21.44, height: 21.44, left: 18.15, top: 29.69, position: 'absolute', background: '#87A6BF'}} />
+            </div>
+            <div data-property-1="Default" style={{width: 60.18, height: 99.06, left: 284.28, top: 174.31, position: 'absolute'}}>
+                <div style={{width: 60.18, height: 99.06, left: 0, top: 0, position: 'absolute', background: '#5479BB', outline: '0.04px white solid', outlineOffset: '-0.02px'}} />
+                <div style={{width: 28.04, height: 21.44, left: 17.60, top: 65.43, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 10.05, height: 25.90, left: 36.84, top: 71.62, position: 'absolute', transform: 'rotate(-10deg)', transformOrigin: 'top left', background: '#5479BB'}} />
+                <div style={{width: 18.70, height: 8.25, left: 23.09, top: 58.29, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 13.20, height: 7.70, left: 30.24, top: 51.14, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 13.20, height: 7.70, left: 9.90, top: 65.98, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 13.20, height: 7.70, left: 12.65, top: 72.58, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 13.20, height: 7.70, left: 21.44, top: 84.68, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 5.50, height: 7.70, left: 33.54, top: 28.04, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 6.05, height: 8.25, left: 51.14, top: 7.15, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 6.05, height: 8.25, left: 39.04, top: 1.65, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 6.05, height: 8.25, left: 43.10, top: 9.51, position: 'absolute', transform: 'rotate(-65deg)', transformOrigin: 'top left', background: '#5479BB'}} />
+                <div style={{width: 1.65, height: 7.15, left: 31.89, top: 34.09, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 2.75, height: 5.50, left: 42.89, top: 9.35, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 4.95, height: 6.05, left: 34.64, top: 2.20, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 1.10, height: 13.20, left: 31.89, top: 39.04, position: 'absolute', background: '#5479BB'}} />
+            </div>
+            <div data-property-1="Default" style={{width: 11.83, height: 16.06, left: 316.17, top: 158.91, position: 'absolute'}}>
+                <div style={{width: 11.83, height: 16.06, left: 0, top: 0, position: 'absolute', background: '#5479BB', outline: '0.04px white solid', outlineOffset: '-0.02px'}} />
+                <div style={{width: 8.25, height: 11.55, left: 1.65, top: 2.75, position: 'absolute', background: '#5479BB'}} />
+            </div>
+            <div data-property-1="Default" style={{width: 97.52, height: 70.97, left: 343.12, top: 150.66, position: 'absolute'}}>
+                <div style={{width: 97.52, height: 70.97, left: 0, top: 0, position: 'absolute', background: '#5C6AC3', outline: '0.04px white solid', outlineOffset: '-0.02px'}} />
+                <div style={{width: 63.92, height: 8.25, left: 3.83, top: 32.90, position: 'absolute', transform: 'rotate(-9deg)', transformOrigin: 'top left', background: '#5C6AC3'}} />
+                <div style={{width: 53.04, height: 8.25, left: 43.68, top: 37.55, position: 'absolute', transform: 'rotate(-39deg)', transformOrigin: 'top left', background: '#5C6AC3'}} />
+                <div style={{width: 39.45, height: 5.50, left: 48.85, top: 62.07, position: 'absolute', transform: 'rotate(-76deg)', transformOrigin: 'top left', background: '#5C6AC3'}} />
+            </div>
+            <div data-property-1="Default" style={{width: 88.99, height: 50.05, left: 371.71, top: 124.27, position: 'absolute'}}>
+                <div style={{width: 88.99, height: 50.05, left: 0, top: 0, position: 'absolute', background: '#5479BB', outline: '0.04px white solid', outlineOffset: '-0.02px'}} />
+                <div style={{width: 67.08, height: 10.77, left: 8.03, top: 39.16, position: 'absolute', transform: 'rotate(-32deg)', transformOrigin: 'top left', background: '#5479BB'}} />
+                <div style={{width: 11.06, height: 10.77, left: 69.05, top: 23.81, position: 'absolute', transform: 'rotate(-32deg)', transformOrigin: 'top left', background: '#5479BB'}} />
+                <div style={{width: 11.06, height: 10.77, left: 20.89, top: 37.01, position: 'absolute', transform: 'rotate(-32deg)', transformOrigin: 'top left', background: '#5479BB'}} />
+                <div style={{width: 7.12, height: 10.77, left: 62.18, top: 15.69, position: 'absolute', transform: 'rotate(-32deg)', transformOrigin: 'top left', background: '#5479BB'}} />
+                <div style={{width: 32.82, height: 6.30, left: 35.79, top: 29.68, position: 'absolute', transform: 'rotate(-25deg)', transformOrigin: 'top left', background: '#5479BB'}} />
+                <div style={{width: 34.79, height: 8.08, left: 20.35, top: 28.72, position: 'absolute', transform: 'rotate(-40deg)', transformOrigin: 'top left', background: '#5479BB'}} />
+            </div>
+            <div data-property-1="Default" style={{width: 30.89, height: 32.76, left: 403.05, top: 168.81, position: 'absolute'}}>
+                <div style={{width: 30.89, height: 32.76, left: 0, top: 0, position: 'absolute', background: '#92AFE4', outline: '0.04px white solid', outlineOffset: '-0.02px'}} />
+                <div style={{width: 11.55, height: 10.45, left: 12.10, top: 11, position: 'absolute', background: '#92AFE4'}} />
+                <div style={{width: 13.70, height: 4.87, left: 14.96, top: 10.98, position: 'absolute', transform: 'rotate(-50deg)', transformOrigin: 'top left', background: '#92AFE4'}} />
+                <div style={{width: 13.70, height: 6.85, left: 7.70, top: 23.20, position: 'absolute', transform: 'rotate(-58deg)', transformOrigin: 'top left', background: '#92AFE4'}} />
+            </div>
+            <div data-property-1="Default" style={{width: 25.24, height: 30.70, left: 398.65, top: 193.55, position: 'absolute'}}>
+                <div style={{width: 25.24, height: 30.70, left: 0, top: 0, position: 'absolute', background: '#5479BB', outline: '0.04px white solid', outlineOffset: '-0.02px'}} />
+                <div style={{width: 14.71, height: 21.30, left: 11.96, top: 3.52, position: 'absolute', transform: 'rotate(30deg)', transformOrigin: 'top left', background: '#5479BB'}} />
+            </div>
+            <div data-property-1="Default" style={{width: 45.75, height: 16.59, left: 346.42, top: 190.25, position: 'absolute'}}>
+                <div style={{width: 45.75, height: 16.59, left: 0, top: 0, position: 'absolute', background: '#5479BB', outline: '0.04px white solid', outlineOffset: '-0.02px'}} />
+                <div style={{width: 39.04, height: 8.25, left: 2.75, top: 6.05, position: 'absolute', background: '#5479BB'}} />
+            </div>
+            <div data-property-1="Default" style={{width: 17.42, height: 43.58, left: 388.76, top: 217.20, position: 'absolute'}}>
+                <div style={{width: 17.42, height: 43.58, left: 0, top: 0, position: 'absolute', background: '#5479BB', outline: '0.04px white solid', outlineOffset: '-0.02px'}} />
+                <div style={{width: 13.20, height: 14.30, left: 2.20, top: 7.70, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 7.55, height: 21.05, left: 2.73, top: 20.38, position: 'absolute', transform: 'rotate(-14deg)', transformOrigin: 'top left', background: '#5479BB'}} />
+                <div style={{width: 2.75, height: 12.10, left: 10.45, top: 20.89, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 3.85, height: 12.10, left: 5.50, top: 1.65, position: 'absolute', background: '#5479BB'}} />
+            </div>
+            <div data-property-1="Default" style={{width: 17.34, height: 26.97, left: 370.61, top: 217.20, position: 'absolute'}}>
+                <div style={{width: 17.34, height: 26.97, left: 0, top: 0, position: 'absolute', background: '#5479BB', outline: '0.04px white solid', outlineOffset: '-0.02px'}} />
+                <div style={{width: 9.90, height: 8.25, left: 1.65, top: 9.35, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 11, height: 3.85, left: 6.05, top: 7.70, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 3.30, height: 5.50, left: 11.55, top: 2.75, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 3.30, height: 5.50, left: 13.75, top: 4.40, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 3.30, height: 10.13, left: 3.79, top: 16.31, position: 'absolute', transform: 'rotate(-20deg)', transformOrigin: 'top left', background: '#5479BB'}} />
+                <div style={{width: 3.30, height: 6.57, left: 0.13, top: 15.48, position: 'absolute', transform: 'rotate(-20deg)', transformOrigin: 'top left', background: '#5479BB'}} />
+            </div>
+            <div data-property-1="Default" style={{width: 136.98, height: 116.90, left: 131.42, top: 319.47, position: 'absolute'}}>
+                <div style={{width: 136.98, height: 116.90, left: 0, top: 0, position: 'absolute', background: '#5479BB', outline: '0.04px white solid', outlineOffset: '-0.02px'}} />
+                <div style={{width: 47.29, height: 22.54, left: 7.70, top: 62.68, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 23.09, height: 23.64, left: 30.24, top: 79.73, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 23.09, height: 23.64, left: 21.14, top: 66.53, position: 'absolute', transform: 'rotate(25deg)', transformOrigin: 'top left', background: '#5479BB'}} />
+                <div style={{width: 7.97, height: 101.24, left: 119.71, top: 6.84, position: 'absolute', transform: 'rotate(53deg)', transformOrigin: 'top left', background: '#5479BB'}} />
+            </div>
+            <div data-property-1="Default" style={{width: 71.89, height: 96.13, left: 120.42, top: 421.75, position: 'absolute'}}>
+                <div style={{width: 71.89, height: 96.13, left: 0, top: 0, position: 'absolute', background: '#5479BB', outline: '0.04px white solid', outlineOffset: '-0.02px'}} />
+                <div style={{width: 49.49, height: 18.15, left: 11.55, top: 34.64, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 14.85, height: 18.15, left: 28.04, top: 16.50, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 14.85, height: 13.20, left: 50.04, top: 9.35, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 64.67, height: 18.15, left: 19.14, top: 68.92, position: 'absolute', transform: 'rotate(-67deg)', transformOrigin: 'top left', background: '#5479BB'}} />
+                <div style={{width: 98.90, height: 7.06, left: 17.05, top: 91.23, position: 'absolute', transform: 'rotate(-61deg)', transformOrigin: 'top left', background: '#5479BB'}} />
+            </div>
+            <div data-property-1="Default" style={{width: 10.28, height: 14.43, left: 78.86, top: 378.82, position: 'absolute'}}>
+                <div style={{width: 10.28, height: 14.43, left: 0, top: 0, position: 'absolute', background: '#5479BB', outline: '0.04px white solid', outlineOffset: '-0.02px'}} />
+                <div style={{width: 5.73, height: 8.48, left: 1.42, top: 3.85, position: 'absolute', transform: 'rotate(-22deg)', transformOrigin: 'top left', background: '#5479BB'}} />
+                <div style={{width: 2.55, height: 12.95, left: 0.77, top: 1.65, position: 'absolute', transform: 'rotate(-22deg)', transformOrigin: 'top left', background: '#5479BB'}} />
+            </div>
+            <div data-property-1="Default" style={{width: 77.46, height: 120.92, left: 85.23, top: 333.22, position: 'absolute'}}>
+                <div style={{width: 77.46, height: 120.92, left: 0, top: 0, position: 'absolute', background: '#5479BB', outline: '0.04px white solid', outlineOffset: '-0.02px'}} />
+                <div style={{width: 77.46, height: 120.92, left: 0, top: 0, position: 'absolute', background: '#5479BB', outline: '0.04px white solid', outlineOffset: '-0.02px'}} />
+                <div style={{width: 34.64, height: 45.09, left: 9.90, top: 35.19, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 25.84, height: 10.45, left: 30.79, top: 103.92, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 25.84, height: 10.45, left: 44.54, top: 86.88, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 37.39, height: 10.45, left: 15.95, top: 28.59, position: 'absolute', background: '#5479BB'}} />
+                <div style={{width: 25.61, height: 10.45, left: 32.99, top: 23.49, position: 'absolute', transform: 'rotate(-37deg)', transformOrigin: 'top left', background: '#5479BB'}} />
+                <div style={{width: 43.92, height: 29.60, left: 33.12, top: 64.23, position: 'absolute', transform: 'rotate(52deg)', transformOrigin: 'top left', background: '#5479BB'}} />
+            </div>
+            <div data-property-1="Default" style={{width: 41.93, height: 80.56, left: 96.78, top: 433.29, position: 'absolute'}}>
+                <div style={{width: 41.93, height: 80.56, left: 0, top: 0, position: 'absolute', background: '#5479BB', outline: '0.04px white solid', outlineOffset: '-0.02px'}} />
+                <div style={{width: 6.85, height: 49.04, left: 11.20, top: 18.31, position: 'absolute', transform: 'rotate(-25deg)', transformOrigin: 'top left', background: '#5479BB'}} />
+                <div style={{width: 4.58, height: 17.64, left: 24.59, top: 61.31, position: 'absolute', transform: 'rotate(-34deg)', transformOrigin: 'top left', background: '#5479BB'}} />
+                <div style={{width: 5.55, height: 13.38, left: 38.19, top: 57.98, position: 'absolute', transform: 'rotate(62deg)', transformOrigin: 'top left', background: '#5479BB'}} />
+            </div>
+        </div>
+    </div>
+    <div style={{width: 437.75, flexDirection: 'column', justifyContent: 'flex-start', alignItems: 'flex-start', gap: 15.95, display: 'inline-flex'}}>
+        <div style={{width: 437.75, padding: 10.63, background: 'white', boxShadow: '0px 4.400000095367432px 12px -1px rgba(155.13, 155.13, 155.13, 0.36)', borderRadius: 3.54, flexDirection: 'column', justifyContent: 'flex-start', alignItems: 'flex-start', gap: 10.63, display: 'flex'}}>
+            <div style={{alignSelf: 'stretch', background: 'var(--Primary-Blue500, #1A73E9)', borderRadius: 3.54, flexDirection: 'column', justifyContent: 'flex-start', alignItems: 'flex-start', gap: 15.06, display: 'flex'}}>
+                <div style={{alignSelf: 'stretch', borderBottom: '0.89px var(--Grey-Grey100, #F0F0F0) solid', justifyContent: 'flex-start', alignItems: 'center', gap: 189.63, display: 'inline-flex'}}>
+                    <div style={{padding: 8.86, justifyContent: 'center', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                        <div style={{justifyContent: 'center', display: 'flex', flexDirection: 'column', color: 'var(--White, white)', fontSize: 20, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>All India/National (2023-24)</div>
+                    </div>
+                </div>
+            </div>
+            <div style={{flexDirection: 'column', justifyContent: 'flex-start', alignItems: 'flex-start', gap: 14.18, display: 'flex'}}>
+                <div style={{paddingLeft: 14.18, paddingRight: 14.18, paddingTop: 8.86, paddingBottom: 8.86, background: 'var(--White, white)', boxShadow: '0px 4.400000095367432px 12px -1px rgba(222, 222, 222, 0.36)', borderRadius: 5.32, justifyContent: 'flex-start', alignItems: 'center', gap: 5.32, display: 'inline-flex'}}>
+                    <div style={{width: 125.83, paddingLeft: 1.77, paddingRight: 1.77, paddingTop: 5.32, paddingBottom: 5.32, flexDirection: 'column', justifyContent: 'flex-start', alignItems: 'flex-start', gap: 1.77, display: 'inline-flex'}}>
+                        <div style={{alignSelf: 'stretch', justifyContent: 'center', display: 'flex', flexDirection: 'column', color: 'var(--Grey-Grey900, #363B42)', fontSize: 16, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>No.of Schools</div>
+                        <div style={{alignSelf: 'stretch', justifyContent: 'center', display: 'flex', flexDirection: 'column', color: 'var(--Grey-Grey900, #363B42)', fontSize: 20, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>1471891</div>
+                    </div>
+                    <div style={{width: 125.83, paddingLeft: 1.77, paddingRight: 1.77, paddingTop: 5.32, paddingBottom: 5.32, flexDirection: 'column', justifyContent: 'flex-start', alignItems: 'flex-start', gap: 1.77, display: 'inline-flex'}}>
+                        <div style={{alignSelf: 'stretch', justifyContent: 'center', display: 'flex', flexDirection: 'column', color: 'var(--Grey-Grey900, #363B42)', fontSize: 16, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>Urban</div>
+                        <div style={{alignSelf: 'stretch', justifyContent: 'center', display: 'flex', flexDirection: 'column', color: 'var(--Grey-Grey900, #363B42)', fontSize: 20, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>2.60 Lakh</div>
+                    </div>
+                    <div style={{width: 125.83, paddingLeft: 1.77, paddingRight: 1.77, paddingTop: 5.32, paddingBottom: 5.32, flexDirection: 'column', justifyContent: 'flex-start', alignItems: 'flex-start', gap: 1.77, display: 'inline-flex'}}>
+                        <div style={{alignSelf: 'stretch', justifyContent: 'center', display: 'flex', flexDirection: 'column', color: 'var(--Grey-Grey900, #363B42)', fontSize: 16, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>Rural</div>
+                        <div style={{justifyContent: 'center', display: 'flex', flexDirection: 'column', color: 'var(--Grey-Grey900, #363B42)', fontSize: 20, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>12.12 Lakh</div>
+                    </div>
+                </div>
+                <div style={{paddingLeft: 14.18, paddingRight: 14.18, paddingTop: 8.86, paddingBottom: 8.86, background: 'var(--White, white)', boxShadow: '0px 4.400000095367432px 12px -1px rgba(222, 222, 222, 0.36)', borderRadius: 5.32, justifyContent: 'flex-start', alignItems: 'center', gap: 5.32, display: 'inline-flex'}}>
+                    <div style={{width: 125.83, paddingLeft: 1.77, paddingRight: 1.77, paddingTop: 5.32, paddingBottom: 5.32, flexDirection: 'column', justifyContent: 'flex-start', alignItems: 'flex-start', gap: 1.77, display: 'inline-flex'}}>
+                        <div style={{alignSelf: 'stretch', justifyContent: 'center', display: 'flex', flexDirection: 'column', color: 'var(--Grey-Grey900, #363B42)', fontSize: 16, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>No.of Teachers</div>
+                        <div style={{alignSelf: 'stretch', justifyContent: 'center', display: 'flex', flexDirection: 'column', color: 'var(--Grey-Grey900, #363B42)', fontSize: 20, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>1471891</div>
+                    </div>
+                    <div style={{width: 125.83, paddingLeft: 1.77, paddingRight: 1.77, paddingTop: 5.32, paddingBottom: 5.32, flexDirection: 'column', justifyContent: 'flex-start', alignItems: 'flex-start', gap: 1.77, display: 'inline-flex'}}>
+                        <div style={{alignSelf: 'stretch', justifyContent: 'center', display: 'flex', flexDirection: 'column', color: 'var(--Grey-Grey900, #363B42)', fontSize: 16, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>Male</div>
+                        <div style={{alignSelf: 'stretch', justifyContent: 'center', display: 'flex', flexDirection: 'column', color: 'var(--Grey-Grey900, #363B42)', fontSize: 20, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>45.77 Lakh</div>
+                    </div>
+                    <div style={{width: 125.83, paddingLeft: 1.77, paddingRight: 1.77, paddingTop: 5.32, paddingBottom: 5.32, flexDirection: 'column', justifyContent: 'flex-start', alignItems: 'flex-start', gap: 1.77, display: 'inline-flex'}}>
+                        <div style={{alignSelf: 'stretch', justifyContent: 'center', display: 'flex', flexDirection: 'column', color: 'var(--Grey-Grey900, #363B42)', fontSize: 16, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>Female</div>
+                        <div style={{justifyContent: 'center', display: 'flex', flexDirection: 'column', color: 'var(--Grey-Grey900, #363B42)', fontSize: 20, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>58.31 Lakh</div>
+                    </div>
+                </div>
+                <div style={{paddingLeft: 14.18, paddingRight: 14.18, paddingTop: 8.86, paddingBottom: 8.86, background: 'var(--White, white)', boxShadow: '0px 4.400000095367432px 12px -1px rgba(222, 222, 222, 0.36)', borderRadius: 5.32, justifyContent: 'flex-start', alignItems: 'center', gap: 5.32, display: 'inline-flex'}}>
+                    <div style={{width: 125.83, paddingLeft: 1.77, paddingRight: 1.77, paddingTop: 5.32, paddingBottom: 5.32, flexDirection: 'column', justifyContent: 'flex-start', alignItems: 'flex-start', gap: 1.77, display: 'inline-flex'}}>
+                        <div style={{alignSelf: 'stretch', justifyContent: 'center', display: 'flex', flexDirection: 'column', color: 'var(--Grey-Grey900, #363B42)', fontSize: 16, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>No.of Students</div>
+                        <div style={{alignSelf: 'stretch', justifyContent: 'center', display: 'flex', flexDirection: 'column', color: 'var(--Grey-Grey900, #363B42)', fontSize: 20, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>1471891</div>
+                    </div>
+                    <div style={{width: 125.83, paddingLeft: 1.77, paddingRight: 1.77, paddingTop: 5.32, paddingBottom: 5.32, flexDirection: 'column', justifyContent: 'flex-start', alignItems: 'flex-start', gap: 1.77, display: 'inline-flex'}}>
+                        <div style={{alignSelf: 'stretch', justifyContent: 'center', display: 'flex', flexDirection: 'column', color: 'var(--Grey-Grey900, #363B42)', fontSize: 16, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>Boys</div>
+                        <div style={{alignSelf: 'stretch', justifyContent: 'center', display: 'flex', flexDirection: 'column', color: 'var(--Grey-Grey900, #363B42)', fontSize: 20, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>12.60 Crore</div>
+                    </div>
+                    <div style={{width: 125.83, paddingLeft: 1.77, paddingRight: 1.77, paddingTop: 5.32, paddingBottom: 5.32, flexDirection: 'column', justifyContent: 'flex-start', alignItems: 'flex-start', gap: 1.77, display: 'inline-flex'}}>
+                        <div style={{alignSelf: 'stretch', justifyContent: 'center', display: 'flex', flexDirection: 'column', color: 'var(--Grey-Grey900, #363B42)', fontSize: 16, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>Girls</div>
+                        <div style={{alignSelf: 'stretch', justifyContent: 'center', display: 'flex', flexDirection: 'column', color: 'var(--Grey-Grey900, #363B42)', fontSize: 20, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>11.12 Crore</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div style={{width: 437.75, padding: 10.63, background: 'white', boxShadow: '0px 4.400000095367432px 12px -1px rgba(155.13, 155.13, 155.13, 0.36)', borderRadius: 3.54, flexDirection: 'column', justifyContent: 'flex-start', alignItems: 'flex-start', gap: 10.63, display: 'flex'}}>
+            <div style={{alignSelf: 'stretch', background: 'var(--Primary-Blue500, #1A73E9)', borderRadius: 3.54, flexDirection: 'column', justifyContent: 'flex-start', alignItems: 'flex-start', gap: 15.06, display: 'flex'}}>
+                <div style={{alignSelf: 'stretch', borderBottom: '0.89px var(--Grey-Grey100, #F0F0F0) solid', justifyContent: 'flex-start', alignItems: 'center', gap: 189.63, display: 'inline-flex'}}>
+                    <div style={{padding: 8.86, justifyContent: 'center', alignItems: 'center', gap: 8.86, display: 'flex'}}>
+                        <div style={{justifyContent: 'center', display: 'flex', flexDirection: 'column', color: 'var(--White, white)', fontSize: 20, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>Impact of Various Schemes and Initiatives</div>
+                    </div>
+                </div>
+            </div>
+            <div style={{width: 416.48, justifyContent: 'flex-start', alignItems: 'flex-start', gap: 8.86, display: 'inline-flex', flexWrap: 'wrap', alignContent: 'flex-start'}}>
+                <div data-property-1="Default" style={{width: 203.81, paddingLeft: 8.86, paddingRight: 8.86, paddingTop: 5.32, paddingBottom: 5.32, background: 'var(--White, white)', borderRadius: 3.54, flexDirection: 'column', justifyContent: 'flex-start', alignItems: 'flex-start', gap: 5.32, display: 'inline-flex'}}>
+                    <div style={{alignSelf: 'stretch', color: 'var(--Grey-Grey900, #363B42)', fontSize: 14.18, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>Gross Enrollment Ratio</div>
+                    <div style={{alignSelf: 'stretch', flexDirection: 'column', justifyContent: 'flex-start', alignItems: 'flex-start', gap: 1.77, display: 'flex'}}>
+                        <div style={{alignSelf: 'stretch', color: 'var(--Grey-Grey900, #363B42)', fontSize: 12.41, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>Middle</div>
+                        <div style={{alignSelf: 'stretch', color: 'var(--Grey-Grey900, #363B42)', fontSize: 12.41, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>89.5%</div>
+                    </div>
+                    <div style={{alignSelf: 'stretch', flexDirection: 'column', justifyContent: 'flex-start', alignItems: 'flex-start', gap: 1.77, display: 'flex'}}>
+                        <div style={{color: 'var(--Grey-Grey900, #363B42)', fontSize: 12.41, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>Secondary</div>
+                        <div style={{alignSelf: 'stretch', color: 'var(--Grey-Grey900, #363B42)', fontSize: 12.41, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>66.5%</div>
+                    </div>
+                </div>
+                <div data-property-1="Default" style={{width: 203.81, paddingLeft: 8.86, paddingRight: 8.86, paddingTop: 5.32, paddingBottom: 5.32, background: 'var(--White, white)', borderRadius: 3.54, flexDirection: 'column', justifyContent: 'flex-start', alignItems: 'flex-start', gap: 5.32, display: 'inline-flex'}}>
+                    <div style={{alignSelf: 'stretch', color: 'var(--Grey-Grey900, #363B42)', fontSize: 14.18, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>Dropout Rate</div>
+                    <div style={{alignSelf: 'stretch', flexDirection: 'column', justifyContent: 'flex-start', alignItems: 'flex-start', gap: 1.77, display: 'flex'}}>
+                        <div style={{alignSelf: 'stretch', color: 'var(--Grey-Grey900, #363B42)', fontSize: 12.41, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>Preparatory</div>
+                        <div style={{alignSelf: 'stretch', color: 'var(--Grey-Grey900, #363B42)', fontSize: 12.41, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>3.7%</div>
+                    </div>
+                    <div style={{alignSelf: 'stretch', flexDirection: 'column', justifyContent: 'flex-start', alignItems: 'flex-start', gap: 1.77, display: 'flex'}}>
+                        <div style={{color: 'var(--Grey-Grey900, #363B42)', fontSize: 12.41, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>Secondary</div>
+                        <div style={{alignSelf: 'stretch', color: 'var(--Grey-Grey900, #363B42)', fontSize: 12.41, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>10.5%</div>
+                    </div>
+                </div>
+                <div data-property-1="Default" style={{width: 203.81, paddingLeft: 8.86, paddingRight: 8.86, paddingTop: 5.32, paddingBottom: 5.32, background: 'var(--White, white)', borderRadius: 3.54, flexDirection: 'column', justifyContent: 'flex-start', alignItems: 'flex-start', gap: 5.32, display: 'inline-flex'}}>
+                    <div style={{alignSelf: 'stretch', color: 'var(--Grey-Grey900, #363B42)', fontSize: 14.18, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>Pupil-Teacher Rate</div>
+                    <div style={{alignSelf: 'stretch', flexDirection: 'column', justifyContent: 'flex-start', alignItems: 'flex-start', gap: 1.77, display: 'flex'}}>
+                        <div style={{alignSelf: 'stretch', color: 'var(--Grey-Grey900, #363B42)', fontSize: 12.41, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>Preparatory</div>
+                        <div style={{alignSelf: 'stretch', color: 'var(--Grey-Grey900, #363B42)', fontSize: 12.41, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>13.0</div>
+                    </div>
+                    <div style={{alignSelf: 'stretch', flexDirection: 'column', justifyContent: 'flex-start', alignItems: 'flex-start', gap: 1.77, display: 'flex'}}>
+                        <div style={{color: 'var(--Grey-Grey900, #363B42)', fontSize: 12.41, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>Middle</div>
+                        <div style={{alignSelf: 'stretch', color: 'var(--Grey-Grey900, #363B42)', fontSize: 12.41, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>18.0</div>
+                    </div>
+                </div>
+                <div data-property-1="Default" style={{width: 203.81, paddingLeft: 8.86, paddingRight: 8.86, paddingTop: 5.32, paddingBottom: 5.32, background: 'var(--White, white)', borderRadius: 3.54, flexDirection: 'column', justifyContent: 'flex-start', alignItems: 'flex-start', gap: 5.32, display: 'inline-flex'}}>
+                    <div style={{alignSelf: 'stretch', color: 'var(--Grey-Grey900, #363B42)', fontSize: 14.18, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>Transition Rate</div>
+                    <div style={{alignSelf: 'stretch', flexDirection: 'column', justifyContent: 'flex-start', alignItems: 'flex-start', gap: 1.77, display: 'flex'}}>
+                        <div style={{alignSelf: 'stretch', color: 'var(--Grey-Grey900, #363B42)', fontSize: 12.41, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>Preparatory to Middle</div>
+                        <div style={{alignSelf: 'stretch', color: 'var(--Grey-Grey900, #363B42)', fontSize: 12.41, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>3.7%</div>
+                    </div>
+                    <div style={{alignSelf: 'stretch', flexDirection: 'column', justifyContent: 'flex-start', alignItems: 'flex-start', gap: 1.77, display: 'flex'}}>
+                        <div style={{color: 'var(--Grey-Grey900, #363B42)', fontSize: 12.41, fontFamily: 'Noto Sans', fontWeight: '400', wordWrap: 'break-word'}}>Middle to secondary</div>
+                        <div style={{alignSelf: 'stretch', color: 'var(--Grey-Grey900, #363B42)', fontSize: 12.41, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>10.5%</div>
+                    </div>
+                </div>
+                <div data-property-1="Default" style={{width: 203.81, paddingLeft: 8.86, paddingRight: 8.86, paddingTop: 5.32, paddingBottom: 5.32, background: 'var(--White, white)', borderRadius: 3.54, flexDirection: 'column', justifyContent: 'flex-start', alignItems: 'flex-start', gap: 5.32, display: 'inline-flex'}}>
+                    <div style={{alignSelf: 'stretch', color: 'var(--Grey-Grey900, #363B42)', fontSize: 14.18, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>Schools with Electricity Connection</div>
+                    <div style={{alignSelf: 'stretch', flexDirection: 'column', justifyContent: 'flex-start', alignItems: 'flex-start', gap: 1.77, display: 'flex'}}>
+                        <div style={{alignSelf: 'stretch', color: 'var(--Grey-Grey900, #363B42)', fontSize: 21.27, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>91.77%</div>
+                    </div>
+                </div>
+                <div data-property-1="Default" style={{width: 203.81, paddingLeft: 8.86, paddingRight: 8.86, paddingTop: 5.32, paddingBottom: 5.32, background: 'var(--White, white)', borderRadius: 3.54, flexDirection: 'column', justifyContent: 'flex-start', alignItems: 'flex-start', gap: 5.32, display: 'inline-flex'}}>
+                    <div style={{alignSelf: 'stretch', color: 'var(--Grey-Grey900, #363B42)', fontSize: 14.18, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>Schools with Drinking Water</div>
+                    <div style={{alignSelf: 'stretch', flexDirection: 'column', justifyContent: 'flex-start', alignItems: 'flex-start', gap: 1.77, display: 'flex'}}>
+                        <div style={{alignSelf: 'stretch', color: 'var(--Grey-Grey900, #363B42)', fontSize: 21.27, fontFamily: 'Noto Sans', fontWeight: '600', wordWrap: 'break-word'}}>98.33%</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

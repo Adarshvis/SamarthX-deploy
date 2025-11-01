@@ -1,0 +1,90 @@
+[
+  {
+    "_id": "68d59fcacf23b1c2e809c55b",
+    "createdAt": "2025-09-25T20:02:18.333Z",
+    "updatedAt": "2025-10-04T19:34:52.463Z",
+    "globalType": "siteSettings",
+    "siteName": "SamX - Educational Platform",
+    "siteDescription": "Transformative Governance in School Education",
+    "header": {
+      "mainLogo": "68d59f9ccf23b1c2e809c510",
+      "governmentSection": {
+        "leftLogo": "68d59fb2cf23b1c2e809c52a",
+        "governmentName": "GOVERNMENT OF GOA",
+        "councilName": "Goa State Higher Education Council",
+        "rightLogo": "68d59fc4cf23b1c2e809c542"
+      },
+      "searchBar": {
+        "enabled": true,
+        "placeholder": "Search…"
+      }
+    },
+    "footer": {
+      "usefulLinks": {
+        "title": "UseFul Links",
+        "links": [
+          {
+            "label": "Samarth eGov",
+            "id": "68e171ce79378729a2a10e4d"
+          },
+          {
+            "label": "University of Delhi ",
+            "id": "68e171e379378729a2a10e4f"
+          },
+          {
+            "label": "Ministry of Education",
+            "id": "68e171f479378729a2a10e51"
+          },
+          {
+            "label": "Project Samarth",
+            "id": "68e171fb79378729a2a10e53"
+          },
+          {
+            "label": "National Portal of india",
+            "id": "68e1721179378729a2a10e55"
+          },
+          {
+            "label": "Sitemap",
+            "id": "68e1721979378729a2a10e57"
+          }
+        ]
+      },
+      "contactInfo": {
+        "title": "Contact Us",
+        "address": "Institute of Informatics & Communication\nUniversity of Delhi South Campus\nDelhi – 110021",
+        "email": "samarthx@du.ac.in"
+      },
+      "socialMedia": {
+        "title": "Social Media",
+        "platforms": [
+          {
+            "platform": "linkedin",
+            "handle": "SamarthX",
+            "id": "68e1722e79378729a2a10e59"
+          },
+          {
+            "platform": "instagram",
+            "handle": "SamarthX",
+            "id": "68e1723a79378729a2a10e5b"
+          },
+          {
+            "platform": "youtube",
+            "handle": "SamarthX",
+            "id": "68e1724479378729a2a10e5d"
+          }
+        ]
+      },
+      "logos": {
+        "governmentLogo": "68e1729d67c556d1785b4747",
+        "brandLogo": "68e176d967c556d1785b4a9f",
+        "brandName": "",
+        "brandSubtitle": ""
+      },
+      "footerBottom": {
+        "copyright": "SamarthX © 2025",
+        "poweredBy": "Powered by SamarthX"
+      }
+    },
+    "__v": 0
+  }
+]
